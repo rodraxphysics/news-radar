@@ -1,26 +1,37 @@
 {
   "metadata": {
-    "generated": "2026-11-28T06:12:30.000Z",
+    "generated": "2026-11-28T16:36:46.085Z",
     "timezone": "UTC",
     "windowDays": 3,
-    "totalArticles": 68,
+    "totalArticles": 55,
     "sources": 8,
     "hasNewsAPI": false,
     "hasOpenAI": false
   },
   "summary": {
     "type": "extractive",
-    "content": "Today's selection covers 68 articles from 8 trusted sources, including 36 on Artificial Intelligence and 12 on Fraud/Cybersecurity.\n\n• **AI Spotlight**: Jensen Huang Is Back, and So Is His Plaque at Denny’s\n• **Companies in Focus**: Coverage includes developments from OpenAI, Google, Anthropic\n• **Security Alert**: Malwarebytes Antivirus: Get 50% off during Black Friday 2026\n• **Threat Landscape**: Today's coverage highlights ransomware, data breaches, malware\n• **Source Diversity**: Articles sourced from BleepingComputer, NY Times Tech, BBC Technology, TechCrunch, SecurityWeek and others\n• **Fresh Content**: 23 articles published in the last 24 hours",
-    "generated": "2026-11-28T06:12:30.000Z",
+    "content": "Today's selection covers 55 articles from 8 trusted sources, including 28 on Artificial Intelligence and 10 on Fraud/Cybersecurity.\n\n• **AI Spotlight**: OpenAI counter-sues Apple over alleged theft of trade secrets\n• **Companies in Focus**: Coverage includes developments from OpenAI, Google, Anthropic\n• **Security Alert**: Malwarebytes Antivirus: Get 50% off during Black Friday 2026\n• **Threat Landscape**: Today's coverage highlights ransomware, data breaches, malware\n• **Source Diversity**: Articles sourced from BBC Technology, BleepingComputer, TechCrunch, NY Times Tech, SecurityWeek and others\n• **Fresh Content**: 9 articles published in the last 24 hours",
+    "generated": "2026-11-28T16:36:46.085Z",
     "stats": {
-      "totalArticles": 68,
-      "aiArticles": 36,
-      "fraudArticles": 12,
+      "totalArticles": 55,
+      "aiArticles": 28,
+      "fraudArticles": 10,
       "sources": 8,
-      "todayCount": 23
+      "todayCount": 9
     }
   },
   "top": [
+    {
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "description": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+      "source": "BBC Technology",
+      "domain": "bbc.com",
+      "pubDate": "Sat, 28 Nov 2026 11:35:34 GMT",
+      "category": "ai",
+      "score": 98.5,
+      "imageUrl": null
+    },
     {
       "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
       "link": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
@@ -29,29 +40,7 @@
       "domain": "bleepingcomputer.com",
       "pubDate": "Fri, 27 Nov 2026 09:22:06 -0500",
       "category": "fraud",
-      "score": 90.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Jensen Huang Is Back, and So Is His Plaque at Denny’s",
-      "link": "https://www.nytimes.com/2026/11/26/business/dennys-jensen-huang-nvidia-plaque.html",
-      "description": "The chain said it had restored a plaque honoring Mr. Huang above a booth in San Jose, Calif., where he is said to have developed the idea for Nvidia.",
-      "source": "NY Times Tech",
-      "domain": "nytimes.com",
-      "pubDate": "Fri, 27 Nov 2026 10:17:23 +0000",
-      "category": "ai",
-      "score": 85.5,
-      "imageUrl": null
-    },
-    {
-      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-      "description": "With an official PC version potentially still months away, fans are getting impatient.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Sat, 28 Nov 2026 01:30:50 GMT",
-      "category": "ai",
-      "score": 83.5,
+      "score": 82.6,
       "imageUrl": null
     },
     {
@@ -66,52 +55,41 @@
       "imageUrl": null
     },
     {
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "description": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Thu, 26 Nov 2026 16:00:00 +0000",
-      "category": "ai",
-      "score": 82,
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "description": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Sat, 28 Nov 2026 10:32:49 -0500",
+      "category": "both",
+      "score": 79.6,
       "imageUrl": null
     },
     {
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "description": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management,...",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 10:00:10 -0500",
+      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+      "description": "With an official PC version potentially still months away, fans are getting impatient.",
+      "source": "BBC Technology",
+      "domain": "bbc.com",
+      "pubDate": "Sat, 28 Nov 2026 01:30:50 GMT",
       "category": "ai",
-      "score": 81.6,
+      "score": 79.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "category": "ai",
+      "score": 79,
       "imageUrl": null
     }
   ],
   "more": [
     {
-      "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
-      "link": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-      "description": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. \nThe post In Other...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Fri, 27 Nov 2026 11:00:00 +0000",
-      "category": "fraud",
-      "score": 81,
-      "imageUrl": null
-    },
-    {
-      "title": "Hex Package Manager Warns of Potential Data Breach",
-      "link": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
-      "description": "A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged.\nThe post Hex Package Manager Warns of Potential...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Fri, 27 Nov 2026 07:44:49 +0000",
-      "category": "fraud",
-      "score": 81,
-      "imageUrl": null
-    },
-    {
       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
       "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
       "description": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
@@ -120,17 +98,6 @@
       "pubDate": "Thu, 26 Nov 2026 20:03:54 +0000",
       "category": "ai",
       "score": 79,
-      "imageUrl": null
-    },
-    {
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "description": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 13:57:42 -0500",
-      "category": "fraud",
-      "score": 77.6,
       "imageUrl": null
     },
     {
@@ -145,58 +112,36 @@
       "imageUrl": null
     },
     {
-      "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
-      "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
-      "description": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate th...",
-      "source": "Dark Reading",
-      "domain": "darkreading.com",
-      "pubDate": "Fri, 27 Nov 2026 15:27:20 GMT",
+      "title": "Jensen Huang Is Back, and So Is His Plaque at Denny’s",
+      "link": "https://www.nytimes.com/2026/11/26/business/dennys-jensen-huang-nvidia-plaque.html",
+      "description": "The chain said it had restored a plaque honoring Mr. Huang above a booth in San Jose, Calif., where he is said to have developed the idea for Nvidia.",
+      "source": "NY Times Tech",
+      "domain": "nytimes.com",
+      "pubDate": "Fri, 27 Nov 2026 10:17:23 +0000",
       "category": "ai",
-      "score": 76.5,
+      "score": 77.5,
       "imageUrl": null
     },
     {
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "description": "Widgets, your way. | Photo: Allison Johnson / The Verge\t\n\nAside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus.\nWhat I need is a widget. It need...",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "pubDate": "2026-11-27T14:00:00.000Z",
-      "category": "ai",
-      "score": 75.6,
-      "imageUrl": null
-    },
-    {
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "description": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Departm...",
+      "title": "New Boston Scientific data breach exposes personal, medical info",
+      "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+      "description": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
       "source": "BleepingComputer",
       "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 10:09:40 -0500",
-      "category": "ai",
-      "score": 75.6,
-      "imageUrl": null
-    },
-    {
-      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "link": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-      "description": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 03:06:58 -0500",
-      "category": "ai",
-      "score": 75.6,
-      "imageUrl": null
-    },
-    {
-      "title": "100,000 Potentially Impacted by Colorado Data Breach",
-      "link": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
-      "description": "Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data.\nThe post 100,000 Potentially Impacted by Colorado Data Breach appeared first on...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Fri, 27 Nov 2026 09:30:54 +0000",
+      "pubDate": "Fri, 27 Nov 2026 13:57:42 -0500",
       "category": "fraud",
-      "score": 75,
+      "score": 75.6,
+      "imageUrl": null
+    },
+    {
+      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
+      "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
+      "description": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management,...",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Fri, 27 Nov 2026 10:00:10 -0500",
+      "category": "ai",
+      "score": 73.6,
       "imageUrl": null
     },
     {
@@ -211,14 +156,25 @@
       "imageUrl": null
     },
     {
-      "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-      "link": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-      "description": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Thu, 26 Nov 2026 10:23:28 -0500",
+      "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
+      "link": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
+      "description": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. \nThe post In Other...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Fri, 27 Nov 2026 11:00:00 +0000",
       "category": "fraud",
-      "score": 73.6,
+      "score": 73,
+      "imageUrl": null
+    },
+    {
+      "title": "Hex Package Manager Warns of Potential Data Breach",
+      "link": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
+      "description": "A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged.\nThe post Hex Package Manager Warns of Potential...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Fri, 27 Nov 2026 07:44:49 +0000",
+      "category": "fraud",
+      "score": 73,
       "imageUrl": null
     },
     {
@@ -233,28 +189,6 @@
       "imageUrl": null
     },
     {
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "description": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 05:10:15 -0500",
-      "category": "fraud",
-      "score": 72.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-      "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-      "description": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Thu, 26 Nov 2026 09:27:44 GMT",
-      "category": "ai",
-      "score": 71.5,
-      "imageUrl": null
-    },
-    {
       "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
       "link": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
       "description": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows...",
@@ -266,14 +200,14 @@
       "imageUrl": null
     },
     {
-      "title": "Has vibe coding made open source the new normal for synths?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
-      "description": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, l...",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "pubDate": "2026-11-25T13:00:00.000Z",
+      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+      "description": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Thu, 26 Nov 2026 16:00:00 +0000",
       "category": "ai",
-      "score": 70.6,
+      "score": 70,
       "imageUrl": null
     },
     {
@@ -299,14 +233,80 @@
       "imageUrl": null
     },
     {
-      "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
-      "description": "A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
+      "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+      "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
+      "description": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate th...",
       "source": "Dark Reading",
       "domain": "darkreading.com",
-      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "category": "fraud",
+      "pubDate": "Fri, 27 Nov 2026 15:27:20 GMT",
+      "category": "ai",
       "score": 68.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "description": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+      "source": "BBC Technology",
+      "domain": "bbc.com",
+      "pubDate": "Sat, 28 Nov 2026 16:01:09 GMT",
+      "category": "general",
+      "score": 68.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "description": "Widgets, your way. | Photo: Allison Johnson / The Verge\t\n\nAside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus.\nWhat I need is a widget. It need...",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "pubDate": "2026-11-27T14:00:00.000Z",
+      "category": "ai",
+      "score": 67.6,
+      "imageUrl": null
+    },
+    {
+      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+      "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+      "description": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Departm...",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Fri, 27 Nov 2026 10:09:40 -0500",
+      "category": "ai",
+      "score": 67.6,
+      "imageUrl": null
+    },
+    {
+      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
+      "link": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
+      "description": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Fri, 27 Nov 2026 03:06:58 -0500",
+      "category": "ai",
+      "score": 67.6,
+      "imageUrl": null
+    },
+    {
+      "title": "100,000 Potentially Impacted by Colorado Data Breach",
+      "link": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
+      "description": "Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data.\nThe post 100,000 Potentially Impacted by Colorado Data Breach appeared first on...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Fri, 27 Nov 2026 09:30:54 +0000",
+      "category": "fraud",
+      "score": 67,
+      "imageUrl": null
+    },
+    {
+      "title": "Drupal warns of new site takeover flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
+      "description": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Fri, 27 Nov 2026 05:10:15 -0500",
+      "category": "fraud",
+      "score": 64.6,
       "imageUrl": null
     },
     {
@@ -317,106 +317,7 @@
       "domain": "bbc.com",
       "pubDate": "Sat, 28 Nov 2026 01:00:00 GMT",
       "category": "general",
-      "score": 68.5,
-      "imageUrl": null
-    },
-    {
-      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "description": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases...",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "pubDate": "2026-11-26T09:54:40.000Z",
-      "category": "ai",
-      "score": 67.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-      "link": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-      "description": "Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign.\nThe post Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Att...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Thu, 26 Nov 2026 11:35:25 +0000",
-      "category": "ai",
-      "score": 67,
-      "imageUrl": null
-    },
-    {
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "link": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-      "description": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 04:56:36 -0500",
-      "category": "general",
-      "score": 66.6,
-      "imageUrl": null
-    },
-    {
-      "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-      "link": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-      "description": "SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code.\nThe post SAP Confirms Cyberattack, Source Code Reportedly Compromise...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Fri, 27 Nov 2026 07:36:14 +0000",
-      "category": "general",
-      "score": 66,
-      "imageUrl": null
-    },
-    {
-      "title": "Zoe Kleinman: Nobody is irreplaceable - unless you're Jensen Huang",
-      "link": "https://www.bbc.co.uk/news/articles/c3rrgqj2zx5yo?at_medium=RSS&at_campaign=rss",
-      "description": "The BBC's technology and AI editor on how Nvidia's boss made himself impossible to fire.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Wed, 25 Nov 2026 10:03:12 GMT",
-      "category": "ai",
-      "score": 65.5,
-      "imageUrl": null
-    },
-    {
-      "title": "How A.I. Is Transforming Mathematics",
-      "link": "https://www.nytimes.com/2026/11/27/podcasts/hardfork-terence-tao.html",
-      "description": "“One thing that A.I. has done is that it’s given us answers without insight, without understanding.”",
-      "source": "NY Times Tech",
-      "domain": "nytimes.com",
-      "pubDate": "Fri, 27 Nov 2026 11:00:20 +0000",
-      "category": "general",
       "score": 64.5,
-      "imageUrl": null
-    },
-    {
-      "title": "Why Some A.I. Evangelists Aren’t Bothered by the Potential for Human Extinction",
-      "link": "https://www.nytimes.com/2026/11/27/magazine/ai-silicon-valley-human-extinction.html",
-      "description": "Understanding the set of beliefs that drives the Silicon Valley vanguard.",
-      "source": "NY Times Tech",
-      "domain": "nytimes.com",
-      "pubDate": "Fri, 27 Nov 2026 10:01:01 +0000",
-      "category": "general",
-      "score": 64.5,
-      "imageUrl": null
-    },
-    {
-      "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
-      "link": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
-      "description": "Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root.\nThe post Critical Juniper Session Smart Conductor Flaw Exploited in Attacks appeared first...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Thu, 26 Nov 2026 13:04:06 +0000",
-      "category": "fraud",
-      "score": 64,
-      "imageUrl": null
-    },
-    {
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "description": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 14:26:04 -0500",
-      "category": "general",
-      "score": 62.6,
       "imageUrl": null
     },
     {
@@ -442,67 +343,23 @@
       "imageUrl": null
     },
     {
-      "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-      "description": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
-      "source": "Dark Reading",
-      "domain": "darkreading.com",
-      "pubDate": "Fri, 27 Nov 2026 14:00:00 GMT",
-      "category": "general",
-      "score": 61.5,
-      "imageUrl": null
-    },
-    {
-      "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-      "link": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-      "description": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to deve...",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Wed, 25 Nov 2026 15:41:43 +0000",
-      "category": "ai",
-      "score": 61,
-      "imageUrl": null
-    },
-    {
-      "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-      "link": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-      "description": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurance...",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Wed, 25 Nov 2026 13:00:00 +0000",
-      "category": "ai",
-      "score": 61,
-      "imageUrl": null
-    },
-    {
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-      "description": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
+      "title": "pCloud confirms password manager hack after suspicious login alerts",
+      "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+      "description": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
       "source": "BleepingComputer",
       "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 06:18:36 -0500",
+      "pubDate": "Fri, 27 Nov 2026 14:26:04 -0500",
       "category": "general",
       "score": 60.6,
       "imageUrl": null
     },
     {
-      "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-      "description": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 04:08:16 -0500",
-      "category": "general",
-      "score": 60.6,
-      "imageUrl": null
-    },
-    {
-      "title": "EA adds AI-generated John Motson to FC 27 video game",
-      "link": "https://www.bbc.co.uk/news/articles/c65y10j841jpo?at_medium=RSS&at_campaign=rss",
-      "description": "The AI-generated Motson will appear in the game on 26 November, with the consent of his son and wife.",
+      "title": "Musk's plan to send a million SpaceX data satellites into space approved",
+      "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
+      "description": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
       "source": "BBC Technology",
       "domain": "bbc.com",
-      "pubDate": "Wed, 25 Nov 2026 10:11:34 GMT",
+      "pubDate": "Thu, 26 Nov 2026 09:27:44 GMT",
       "category": "ai",
       "score": 59.5,
       "imageUrl": null
@@ -541,23 +398,34 @@
       "imageUrl": null
     },
     {
+      "title": "SAP confirms security incident after suspicious GitHub activity",
+      "link": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+      "description": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Fri, 27 Nov 2026 04:56:36 -0500",
+      "category": "general",
+      "score": 58.6,
+      "imageUrl": null
+    },
+    {
+      "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
+      "link": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
+      "description": "SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code.\nThe post SAP Confirms Cyberattack, Source Code Reportedly Compromise...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Fri, 27 Nov 2026 07:36:14 +0000",
+      "category": "general",
+      "score": 58,
+      "imageUrl": null
+    },
+    {
       "title": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
       "link": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
       "description": "FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information.\nThe post FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’ a...",
       "source": "SecurityWeek",
       "domain": "securityweek.com",
       "pubDate": "Thu, 26 Nov 2026 17:06:55 +0000",
-      "category": "general",
-      "score": 58,
-      "imageUrl": null
-    },
-    {
-      "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
-      "link": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
-      "description": "Drupal warns that its previous installer patch left some websites vulnerable to takeover, with attackers already exploiting the gap.\nThe post Drupal Installer Patch Left a Gap Attackers Are Already Ex...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Thu, 26 Nov 2026 09:12:26 +0000",
       "category": "general",
       "score": 58,
       "imageUrl": null
@@ -574,35 +442,13 @@
       "imageUrl": null
     },
     {
-      "title": "Attackers Target .NET Developers With Poisoned Job Assessments",
-      "link": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
-      "description": "Researchers discovered 13 malicious NuGet packages as part of a fake recruitment campaign that spreads malware and gives attackers access to developers' machines.",
+      "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
+      "description": "A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
       "source": "Dark Reading",
       "domain": "darkreading.com",
-      "pubDate": "Wed, 25 Nov 2026 15:48:04 GMT",
-      "category": "both",
-      "score": 56.5,
-      "imageUrl": null
-    },
-    {
-      "title": "It's a Bot World. We're Just Living in It",
-      "link": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
-      "description": "Bot detection has become a losing game. Security teams need to limit privileged access for humans and their machine counterparts equally.",
-      "source": "Dark Reading",
-      "domain": "darkreading.com",
-      "pubDate": "Wed, 25 Nov 2026 15:20:27 GMT",
+      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
       "category": "fraud",
-      "score": 56.5,
-      "imageUrl": null
-    },
-    {
-      "title": "Cyber Insurers See New Divide: AI Defense 'Haves' &amp; 'Have Nots'",
-      "link": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
-      "description": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the curren...",
-      "source": "Dark Reading",
-      "domain": "darkreading.com",
-      "pubDate": "Wed, 25 Nov 2026 15:00:00 GMT",
-      "category": "ai",
       "score": 56.5,
       "imageUrl": null
     },
@@ -618,23 +464,34 @@
       "imageUrl": null
     },
     {
-      "title": "Nothing offers a full look at its AI earbuds and charging case",
-      "link": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-      "description": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcri...",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "pubDate": "2026-11-25T16:00:59.000Z",
-      "category": "ai",
-      "score": 55.6,
+      "title": "How A.I. Is Transforming Mathematics",
+      "link": "https://www.nytimes.com/2026/11/27/podcasts/hardfork-terence-tao.html",
+      "description": "“One thing that A.I. has done is that it’s given us answers without insight, without understanding.”",
+      "source": "NY Times Tech",
+      "domain": "nytimes.com",
+      "pubDate": "Fri, 27 Nov 2026 11:00:20 +0000",
+      "category": "general",
+      "score": 56.5,
       "imageUrl": null
     },
     {
-      "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-      "link": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-      "description": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center...",
+      "title": "Why Some A.I. Evangelists Aren’t Bothered by the Potential for Human Extinction",
+      "link": "https://www.nytimes.com/2026/11/27/magazine/ai-silicon-valley-human-extinction.html",
+      "description": "Understanding the set of beliefs that drives the Silicon Valley vanguard.",
+      "source": "NY Times Tech",
+      "domain": "nytimes.com",
+      "pubDate": "Fri, 27 Nov 2026 10:01:01 +0000",
+      "category": "general",
+      "score": 56.5,
+      "imageUrl": null
+    },
+    {
+      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+      "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+      "description": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases...",
       "source": "The Verge",
       "domain": "theverge.com",
-      "pubDate": "2026-11-25T14:12:33.000Z",
+      "pubDate": "2026-11-26T09:54:40.000Z",
       "category": "ai",
       "score": 55.6,
       "imageUrl": null
@@ -662,25 +519,47 @@
       "imageUrl": null
     },
     {
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "description": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Wed, 25 Nov 2026 14:10:18 +0000",
+      "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
+      "link": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
+      "description": "Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign.\nThe post Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Att...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Thu, 26 Nov 2026 11:35:25 +0000",
       "category": "ai",
       "score": 55,
       "imageUrl": null
     },
     {
-      "title": "Two Newly Disclosed GeoServer Vulnerabilities Under Attack",
-      "link": "https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/",
-      "description": "Attackers are probing GeoServer instances for two high-severity flaws that can be chained with other bugs for unauthenticated RCE.\nThe post Two Newly Disclosed GeoServer Vulnerabilities Under Attack a...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Wed, 25 Nov 2026 15:27:36 +0000",
-      "category": "ai",
-      "score": 55,
+      "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
+      "description": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
+      "source": "Dark Reading",
+      "domain": "darkreading.com",
+      "pubDate": "Fri, 27 Nov 2026 14:00:00 GMT",
+      "category": "general",
+      "score": 53.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Microsoft removes WSUS server role in Windows Server 2028",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
+      "description": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Fri, 27 Nov 2026 06:18:36 -0500",
+      "category": "general",
+      "score": 52.6,
+      "imageUrl": null
+    },
+    {
+      "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
+      "description": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Fri, 27 Nov 2026 04:08:16 -0500",
+      "category": "general",
+      "score": 52.6,
       "imageUrl": null
     },
     {
@@ -695,13 +574,13 @@
       "imageUrl": null
     },
     {
-      "title": "1Password Breach Exposes Customer Data, Internal Source Code",
-      "link": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
-      "description": "A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed.\nThe post 1Password Breach Exposes Customer Data, Internal Source Co...",
+      "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
+      "link": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
+      "description": "Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root.\nThe post Critical Juniper Session Smart Conductor Flaw Exploited in Attacks appeared first...",
       "source": "SecurityWeek",
       "domain": "securityweek.com",
-      "pubDate": "Thu, 26 Nov 2026 08:32:10 +0000",
-      "category": "general",
+      "pubDate": "Thu, 26 Nov 2026 13:04:06 +0000",
+      "category": "fraud",
       "score": 52,
       "imageUrl": null
     },
@@ -728,51 +607,40 @@
       "imageUrl": null
     },
     {
-      "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
-      "link": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-      "description": "The verdict follows a months-long trial in New York.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Wed, 25 Nov 2026 10:52:09 GMT",
+      "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
+      "link": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
+      "description": "Drupal warns that its previous installer patch left some websites vulnerable to takeover, with attackers already exploiting the gap.\nThe post Drupal Installer Patch Left a Gap Attackers Are Already Ex...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Thu, 26 Nov 2026 09:12:26 +0000",
       "category": "general",
-      "score": 44.5,
+      "score": 46,
       "imageUrl": null
     },
     {
-      "title": "How to Use Your Apps With Fewer Taps",
-      "link": "https://www.nytimes.com/2026/11/25/technology/personaltech/apps-widgets.html",
-      "description": "With pop-up menus and widgets, your phone or tablet gives you quick ways to check information and get things done with less effort.",
-      "source": "NY Times Tech",
-      "domain": "nytimes.com",
-      "pubDate": "Wed, 25 Nov 2026 10:03:56 +0000",
+      "title": "1Password Breach Exposes Customer Data, Internal Source Code",
+      "link": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
+      "description": "A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed.\nThe post 1Password Breach Exposes Customer Data, Internal Source Co...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Thu, 26 Nov 2026 08:32:10 +0000",
       "category": "general",
-      "score": 44.5,
-      "imageUrl": null
-    },
-    {
-      "title": "The Web May Be Dying. Can Net Art Save It?",
-      "link": "https://www.nytimes.com/2026/11/25/arts/design/artport-whitney-museum-digital-art-ai-paul.html",
-      "description": "A new exhibition celebrates the possibilities of net art and the vision of the pioneering Whitney Museum curator whose commissions defined the field.",
-      "source": "NY Times Tech",
-      "domain": "nytimes.com",
-      "pubDate": "Wed, 25 Nov 2026 10:02:18 +0000",
-      "category": "general",
-      "score": 44.5,
-      "imageUrl": null
-    },
-    {
-      "title": "Latin America Sees Cyberattacks on Ports, Pipelines &amp; Manufacturing",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
-      "description": "From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region.",
-      "source": "Dark Reading",
-      "domain": "darkreading.com",
-      "pubDate": "Wed, 25 Nov 2026 14:00:00 GMT",
-      "category": "general",
-      "score": 41.5,
+      "score": 40,
       "imageUrl": null
     }
   ],
   "all": [
+    {
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "description": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+      "source": "BBC Technology",
+      "domain": "bbc.com",
+      "pubDate": "Sat, 28 Nov 2026 11:35:34 GMT",
+      "category": "ai",
+      "score": 98.5,
+      "imageUrl": null
+    },
     {
       "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
       "link": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
@@ -781,29 +649,7 @@
       "domain": "bleepingcomputer.com",
       "pubDate": "Fri, 27 Nov 2026 09:22:06 -0500",
       "category": "fraud",
-      "score": 90.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Jensen Huang Is Back, and So Is His Plaque at Denny’s",
-      "link": "https://www.nytimes.com/2026/11/26/business/dennys-jensen-huang-nvidia-plaque.html",
-      "description": "The chain said it had restored a plaque honoring Mr. Huang above a booth in San Jose, Calif., where he is said to have developed the idea for Nvidia.",
-      "source": "NY Times Tech",
-      "domain": "nytimes.com",
-      "pubDate": "Fri, 27 Nov 2026 10:17:23 +0000",
-      "category": "ai",
-      "score": 85.5,
-      "imageUrl": null
-    },
-    {
-      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-      "description": "With an official PC version potentially still months away, fans are getting impatient.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Sat, 28 Nov 2026 01:30:50 GMT",
-      "category": "ai",
-      "score": 83.5,
+      "score": 82.6,
       "imageUrl": null
     },
     {
@@ -818,47 +664,36 @@
       "imageUrl": null
     },
     {
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "description": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Thu, 26 Nov 2026 16:00:00 +0000",
-      "category": "ai",
-      "score": 82,
-      "imageUrl": null
-    },
-    {
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "description": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management,...",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "description": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
       "source": "BleepingComputer",
       "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 10:00:10 -0500",
+      "pubDate": "Sat, 28 Nov 2026 10:32:49 -0500",
+      "category": "both",
+      "score": 79.6,
+      "imageUrl": null
+    },
+    {
+      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+      "description": "With an official PC version potentially still months away, fans are getting impatient.",
+      "source": "BBC Technology",
+      "domain": "bbc.com",
+      "pubDate": "Sat, 28 Nov 2026 01:30:50 GMT",
       "category": "ai",
-      "score": 81.6,
+      "score": 79.5,
       "imageUrl": null
     },
     {
-      "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
-      "link": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-      "description": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. \nThe post In Other...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Fri, 27 Nov 2026 11:00:00 +0000",
-      "category": "fraud",
-      "score": 81,
-      "imageUrl": null
-    },
-    {
-      "title": "Hex Package Manager Warns of Potential Data Breach",
-      "link": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
-      "description": "A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged.\nThe post Hex Package Manager Warns of Potential...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Fri, 27 Nov 2026 07:44:49 +0000",
-      "category": "fraud",
-      "score": 81,
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "category": "ai",
+      "score": 79,
       "imageUrl": null
     },
     {
@@ -873,17 +708,6 @@
       "imageUrl": null
     },
     {
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "description": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 13:57:42 -0500",
-      "category": "fraud",
-      "score": 77.6,
-      "imageUrl": null
-    },
-    {
       "title": "Asia made a big AI bet on Nvidia. What happens now?",
       "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
       "description": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
@@ -895,58 +719,36 @@
       "imageUrl": null
     },
     {
-      "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
-      "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
-      "description": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate th...",
-      "source": "Dark Reading",
-      "domain": "darkreading.com",
-      "pubDate": "Fri, 27 Nov 2026 15:27:20 GMT",
+      "title": "Jensen Huang Is Back, and So Is His Plaque at Denny’s",
+      "link": "https://www.nytimes.com/2026/11/26/business/dennys-jensen-huang-nvidia-plaque.html",
+      "description": "The chain said it had restored a plaque honoring Mr. Huang above a booth in San Jose, Calif., where he is said to have developed the idea for Nvidia.",
+      "source": "NY Times Tech",
+      "domain": "nytimes.com",
+      "pubDate": "Fri, 27 Nov 2026 10:17:23 +0000",
       "category": "ai",
-      "score": 76.5,
+      "score": 77.5,
       "imageUrl": null
     },
     {
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "description": "Widgets, your way. | Photo: Allison Johnson / The Verge\t\n\nAside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus.\nWhat I need is a widget. It need...",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "pubDate": "2026-11-27T14:00:00.000Z",
-      "category": "ai",
-      "score": 75.6,
-      "imageUrl": null
-    },
-    {
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "description": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Departm...",
+      "title": "New Boston Scientific data breach exposes personal, medical info",
+      "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+      "description": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
       "source": "BleepingComputer",
       "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 10:09:40 -0500",
-      "category": "ai",
-      "score": 75.6,
-      "imageUrl": null
-    },
-    {
-      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "link": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-      "description": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 03:06:58 -0500",
-      "category": "ai",
-      "score": 75.6,
-      "imageUrl": null
-    },
-    {
-      "title": "100,000 Potentially Impacted by Colorado Data Breach",
-      "link": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
-      "description": "Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data.\nThe post 100,000 Potentially Impacted by Colorado Data Breach appeared first on...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Fri, 27 Nov 2026 09:30:54 +0000",
+      "pubDate": "Fri, 27 Nov 2026 13:57:42 -0500",
       "category": "fraud",
-      "score": 75,
+      "score": 75.6,
+      "imageUrl": null
+    },
+    {
+      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
+      "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
+      "description": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management,...",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Fri, 27 Nov 2026 10:00:10 -0500",
+      "category": "ai",
+      "score": 73.6,
       "imageUrl": null
     },
     {
@@ -961,14 +763,25 @@
       "imageUrl": null
     },
     {
-      "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-      "link": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-      "description": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Thu, 26 Nov 2026 10:23:28 -0500",
+      "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
+      "link": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
+      "description": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. \nThe post In Other...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Fri, 27 Nov 2026 11:00:00 +0000",
       "category": "fraud",
-      "score": 73.6,
+      "score": 73,
+      "imageUrl": null
+    },
+    {
+      "title": "Hex Package Manager Warns of Potential Data Breach",
+      "link": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
+      "description": "A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged.\nThe post Hex Package Manager Warns of Potential...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Fri, 27 Nov 2026 07:44:49 +0000",
+      "category": "fraud",
+      "score": 73,
       "imageUrl": null
     },
     {
@@ -983,28 +796,6 @@
       "imageUrl": null
     },
     {
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "description": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 05:10:15 -0500",
-      "category": "fraud",
-      "score": 72.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-      "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-      "description": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Thu, 26 Nov 2026 09:27:44 GMT",
-      "category": "ai",
-      "score": 71.5,
-      "imageUrl": null
-    },
-    {
       "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
       "link": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
       "description": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows...",
@@ -1016,14 +807,14 @@
       "imageUrl": null
     },
     {
-      "title": "Has vibe coding made open source the new normal for synths?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
-      "description": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, l...",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "pubDate": "2026-11-25T13:00:00.000Z",
+      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+      "description": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Thu, 26 Nov 2026 16:00:00 +0000",
       "category": "ai",
-      "score": 70.6,
+      "score": 70,
       "imageUrl": null
     },
     {
@@ -1049,14 +840,80 @@
       "imageUrl": null
     },
     {
-      "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
-      "description": "A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
+      "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+      "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
+      "description": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate th...",
       "source": "Dark Reading",
       "domain": "darkreading.com",
-      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "category": "fraud",
+      "pubDate": "Fri, 27 Nov 2026 15:27:20 GMT",
+      "category": "ai",
       "score": 68.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "description": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+      "source": "BBC Technology",
+      "domain": "bbc.com",
+      "pubDate": "Sat, 28 Nov 2026 16:01:09 GMT",
+      "category": "general",
+      "score": 68.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "description": "Widgets, your way. | Photo: Allison Johnson / The Verge\t\n\nAside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus.\nWhat I need is a widget. It need...",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "pubDate": "2026-11-27T14:00:00.000Z",
+      "category": "ai",
+      "score": 67.6,
+      "imageUrl": null
+    },
+    {
+      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+      "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+      "description": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Departm...",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Fri, 27 Nov 2026 10:09:40 -0500",
+      "category": "ai",
+      "score": 67.6,
+      "imageUrl": null
+    },
+    {
+      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
+      "link": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
+      "description": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Fri, 27 Nov 2026 03:06:58 -0500",
+      "category": "ai",
+      "score": 67.6,
+      "imageUrl": null
+    },
+    {
+      "title": "100,000 Potentially Impacted by Colorado Data Breach",
+      "link": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
+      "description": "Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data.\nThe post 100,000 Potentially Impacted by Colorado Data Breach appeared first on...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Fri, 27 Nov 2026 09:30:54 +0000",
+      "category": "fraud",
+      "score": 67,
+      "imageUrl": null
+    },
+    {
+      "title": "Drupal warns of new site takeover flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
+      "description": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Fri, 27 Nov 2026 05:10:15 -0500",
+      "category": "fraud",
+      "score": 64.6,
       "imageUrl": null
     },
     {
@@ -1067,106 +924,7 @@
       "domain": "bbc.com",
       "pubDate": "Sat, 28 Nov 2026 01:00:00 GMT",
       "category": "general",
-      "score": 68.5,
-      "imageUrl": null
-    },
-    {
-      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "description": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases...",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "pubDate": "2026-11-26T09:54:40.000Z",
-      "category": "ai",
-      "score": 67.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-      "link": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-      "description": "Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign.\nThe post Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Att...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Thu, 26 Nov 2026 11:35:25 +0000",
-      "category": "ai",
-      "score": 67,
-      "imageUrl": null
-    },
-    {
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "link": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-      "description": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 04:56:36 -0500",
-      "category": "general",
-      "score": 66.6,
-      "imageUrl": null
-    },
-    {
-      "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-      "link": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-      "description": "SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code.\nThe post SAP Confirms Cyberattack, Source Code Reportedly Compromise...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Fri, 27 Nov 2026 07:36:14 +0000",
-      "category": "general",
-      "score": 66,
-      "imageUrl": null
-    },
-    {
-      "title": "Zoe Kleinman: Nobody is irreplaceable - unless you're Jensen Huang",
-      "link": "https://www.bbc.co.uk/news/articles/c3rrgqj2zx5yo?at_medium=RSS&at_campaign=rss",
-      "description": "The BBC's technology and AI editor on how Nvidia's boss made himself impossible to fire.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Wed, 25 Nov 2026 10:03:12 GMT",
-      "category": "ai",
-      "score": 65.5,
-      "imageUrl": null
-    },
-    {
-      "title": "How A.I. Is Transforming Mathematics",
-      "link": "https://www.nytimes.com/2026/11/27/podcasts/hardfork-terence-tao.html",
-      "description": "“One thing that A.I. has done is that it’s given us answers without insight, without understanding.”",
-      "source": "NY Times Tech",
-      "domain": "nytimes.com",
-      "pubDate": "Fri, 27 Nov 2026 11:00:20 +0000",
-      "category": "general",
       "score": 64.5,
-      "imageUrl": null
-    },
-    {
-      "title": "Why Some A.I. Evangelists Aren’t Bothered by the Potential for Human Extinction",
-      "link": "https://www.nytimes.com/2026/11/27/magazine/ai-silicon-valley-human-extinction.html",
-      "description": "Understanding the set of beliefs that drives the Silicon Valley vanguard.",
-      "source": "NY Times Tech",
-      "domain": "nytimes.com",
-      "pubDate": "Fri, 27 Nov 2026 10:01:01 +0000",
-      "category": "general",
-      "score": 64.5,
-      "imageUrl": null
-    },
-    {
-      "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
-      "link": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
-      "description": "Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root.\nThe post Critical Juniper Session Smart Conductor Flaw Exploited in Attacks appeared first...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Thu, 26 Nov 2026 13:04:06 +0000",
-      "category": "fraud",
-      "score": 64,
-      "imageUrl": null
-    },
-    {
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "description": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 14:26:04 -0500",
-      "category": "general",
-      "score": 62.6,
       "imageUrl": null
     },
     {
@@ -1192,67 +950,23 @@
       "imageUrl": null
     },
     {
-      "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-      "description": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
-      "source": "Dark Reading",
-      "domain": "darkreading.com",
-      "pubDate": "Fri, 27 Nov 2026 14:00:00 GMT",
-      "category": "general",
-      "score": 61.5,
-      "imageUrl": null
-    },
-    {
-      "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-      "link": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-      "description": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to deve...",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Wed, 25 Nov 2026 15:41:43 +0000",
-      "category": "ai",
-      "score": 61,
-      "imageUrl": null
-    },
-    {
-      "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-      "link": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-      "description": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurance...",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Wed, 25 Nov 2026 13:00:00 +0000",
-      "category": "ai",
-      "score": 61,
-      "imageUrl": null
-    },
-    {
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-      "description": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
+      "title": "pCloud confirms password manager hack after suspicious login alerts",
+      "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+      "description": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
       "source": "BleepingComputer",
       "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 06:18:36 -0500",
+      "pubDate": "Fri, 27 Nov 2026 14:26:04 -0500",
       "category": "general",
       "score": 60.6,
       "imageUrl": null
     },
     {
-      "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-      "description": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 04:08:16 -0500",
-      "category": "general",
-      "score": 60.6,
-      "imageUrl": null
-    },
-    {
-      "title": "EA adds AI-generated John Motson to FC 27 video game",
-      "link": "https://www.bbc.co.uk/news/articles/c65y10j841jpo?at_medium=RSS&at_campaign=rss",
-      "description": "The AI-generated Motson will appear in the game on 26 November, with the consent of his son and wife.",
+      "title": "Musk's plan to send a million SpaceX data satellites into space approved",
+      "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
+      "description": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
       "source": "BBC Technology",
       "domain": "bbc.com",
-      "pubDate": "Wed, 25 Nov 2026 10:11:34 GMT",
+      "pubDate": "Thu, 26 Nov 2026 09:27:44 GMT",
       "category": "ai",
       "score": 59.5,
       "imageUrl": null
@@ -1291,23 +1005,34 @@
       "imageUrl": null
     },
     {
+      "title": "SAP confirms security incident after suspicious GitHub activity",
+      "link": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+      "description": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Fri, 27 Nov 2026 04:56:36 -0500",
+      "category": "general",
+      "score": 58.6,
+      "imageUrl": null
+    },
+    {
+      "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
+      "link": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
+      "description": "SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code.\nThe post SAP Confirms Cyberattack, Source Code Reportedly Compromise...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Fri, 27 Nov 2026 07:36:14 +0000",
+      "category": "general",
+      "score": 58,
+      "imageUrl": null
+    },
+    {
       "title": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
       "link": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
       "description": "FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information.\nThe post FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’ a...",
       "source": "SecurityWeek",
       "domain": "securityweek.com",
       "pubDate": "Thu, 26 Nov 2026 17:06:55 +0000",
-      "category": "general",
-      "score": 58,
-      "imageUrl": null
-    },
-    {
-      "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
-      "link": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
-      "description": "Drupal warns that its previous installer patch left some websites vulnerable to takeover, with attackers already exploiting the gap.\nThe post Drupal Installer Patch Left a Gap Attackers Are Already Ex...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Thu, 26 Nov 2026 09:12:26 +0000",
       "category": "general",
       "score": 58,
       "imageUrl": null
@@ -1324,35 +1049,13 @@
       "imageUrl": null
     },
     {
-      "title": "Attackers Target .NET Developers With Poisoned Job Assessments",
-      "link": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
-      "description": "Researchers discovered 13 malicious NuGet packages as part of a fake recruitment campaign that spreads malware and gives attackers access to developers' machines.",
+      "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
+      "description": "A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
       "source": "Dark Reading",
       "domain": "darkreading.com",
-      "pubDate": "Wed, 25 Nov 2026 15:48:04 GMT",
-      "category": "both",
-      "score": 56.5,
-      "imageUrl": null
-    },
-    {
-      "title": "It's a Bot World. We're Just Living in It",
-      "link": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
-      "description": "Bot detection has become a losing game. Security teams need to limit privileged access for humans and their machine counterparts equally.",
-      "source": "Dark Reading",
-      "domain": "darkreading.com",
-      "pubDate": "Wed, 25 Nov 2026 15:20:27 GMT",
+      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
       "category": "fraud",
-      "score": 56.5,
-      "imageUrl": null
-    },
-    {
-      "title": "Cyber Insurers See New Divide: AI Defense 'Haves' &amp; 'Have Nots'",
-      "link": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
-      "description": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the curren...",
-      "source": "Dark Reading",
-      "domain": "darkreading.com",
-      "pubDate": "Wed, 25 Nov 2026 15:00:00 GMT",
-      "category": "ai",
       "score": 56.5,
       "imageUrl": null
     },
@@ -1368,23 +1071,34 @@
       "imageUrl": null
     },
     {
-      "title": "Nothing offers a full look at its AI earbuds and charging case",
-      "link": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-      "description": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcri...",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "pubDate": "2026-11-25T16:00:59.000Z",
-      "category": "ai",
-      "score": 55.6,
+      "title": "How A.I. Is Transforming Mathematics",
+      "link": "https://www.nytimes.com/2026/11/27/podcasts/hardfork-terence-tao.html",
+      "description": "“One thing that A.I. has done is that it’s given us answers without insight, without understanding.”",
+      "source": "NY Times Tech",
+      "domain": "nytimes.com",
+      "pubDate": "Fri, 27 Nov 2026 11:00:20 +0000",
+      "category": "general",
+      "score": 56.5,
       "imageUrl": null
     },
     {
-      "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-      "link": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-      "description": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center...",
+      "title": "Why Some A.I. Evangelists Aren’t Bothered by the Potential for Human Extinction",
+      "link": "https://www.nytimes.com/2026/11/27/magazine/ai-silicon-valley-human-extinction.html",
+      "description": "Understanding the set of beliefs that drives the Silicon Valley vanguard.",
+      "source": "NY Times Tech",
+      "domain": "nytimes.com",
+      "pubDate": "Fri, 27 Nov 2026 10:01:01 +0000",
+      "category": "general",
+      "score": 56.5,
+      "imageUrl": null
+    },
+    {
+      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+      "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+      "description": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases...",
       "source": "The Verge",
       "domain": "theverge.com",
-      "pubDate": "2026-11-25T14:12:33.000Z",
+      "pubDate": "2026-11-26T09:54:40.000Z",
       "category": "ai",
       "score": 55.6,
       "imageUrl": null
@@ -1412,25 +1126,47 @@
       "imageUrl": null
     },
     {
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "description": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Wed, 25 Nov 2026 14:10:18 +0000",
+      "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
+      "link": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
+      "description": "Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign.\nThe post Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Att...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Thu, 26 Nov 2026 11:35:25 +0000",
       "category": "ai",
       "score": 55,
       "imageUrl": null
     },
     {
-      "title": "Two Newly Disclosed GeoServer Vulnerabilities Under Attack",
-      "link": "https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/",
-      "description": "Attackers are probing GeoServer instances for two high-severity flaws that can be chained with other bugs for unauthenticated RCE.\nThe post Two Newly Disclosed GeoServer Vulnerabilities Under Attack a...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Wed, 25 Nov 2026 15:27:36 +0000",
-      "category": "ai",
-      "score": 55,
+      "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
+      "description": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
+      "source": "Dark Reading",
+      "domain": "darkreading.com",
+      "pubDate": "Fri, 27 Nov 2026 14:00:00 GMT",
+      "category": "general",
+      "score": 53.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Microsoft removes WSUS server role in Windows Server 2028",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
+      "description": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Fri, 27 Nov 2026 06:18:36 -0500",
+      "category": "general",
+      "score": 52.6,
+      "imageUrl": null
+    },
+    {
+      "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
+      "description": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Fri, 27 Nov 2026 04:08:16 -0500",
+      "category": "general",
+      "score": 52.6,
       "imageUrl": null
     },
     {
@@ -1445,13 +1181,13 @@
       "imageUrl": null
     },
     {
-      "title": "1Password Breach Exposes Customer Data, Internal Source Code",
-      "link": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
-      "description": "A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed.\nThe post 1Password Breach Exposes Customer Data, Internal Source Co...",
+      "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
+      "link": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
+      "description": "Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root.\nThe post Critical Juniper Session Smart Conductor Flaw Exploited in Attacks appeared first...",
       "source": "SecurityWeek",
       "domain": "securityweek.com",
-      "pubDate": "Thu, 26 Nov 2026 08:32:10 +0000",
-      "category": "general",
+      "pubDate": "Thu, 26 Nov 2026 13:04:06 +0000",
+      "category": "fraud",
       "score": 52,
       "imageUrl": null
     },
@@ -1478,47 +1214,25 @@
       "imageUrl": null
     },
     {
-      "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
-      "link": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-      "description": "The verdict follows a months-long trial in New York.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Wed, 25 Nov 2026 10:52:09 GMT",
+      "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
+      "link": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
+      "description": "Drupal warns that its previous installer patch left some websites vulnerable to takeover, with attackers already exploiting the gap.\nThe post Drupal Installer Patch Left a Gap Attackers Are Already Ex...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Thu, 26 Nov 2026 09:12:26 +0000",
       "category": "general",
-      "score": 44.5,
+      "score": 46,
       "imageUrl": null
     },
     {
-      "title": "How to Use Your Apps With Fewer Taps",
-      "link": "https://www.nytimes.com/2026/11/25/technology/personaltech/apps-widgets.html",
-      "description": "With pop-up menus and widgets, your phone or tablet gives you quick ways to check information and get things done with less effort.",
-      "source": "NY Times Tech",
-      "domain": "nytimes.com",
-      "pubDate": "Wed, 25 Nov 2026 10:03:56 +0000",
+      "title": "1Password Breach Exposes Customer Data, Internal Source Code",
+      "link": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
+      "description": "A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed.\nThe post 1Password Breach Exposes Customer Data, Internal Source Co...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Thu, 26 Nov 2026 08:32:10 +0000",
       "category": "general",
-      "score": 44.5,
-      "imageUrl": null
-    },
-    {
-      "title": "The Web May Be Dying. Can Net Art Save It?",
-      "link": "https://www.nytimes.com/2026/11/25/arts/design/artport-whitney-museum-digital-art-ai-paul.html",
-      "description": "A new exhibition celebrates the possibilities of net art and the vision of the pioneering Whitney Museum curator whose commissions defined the field.",
-      "source": "NY Times Tech",
-      "domain": "nytimes.com",
-      "pubDate": "Wed, 25 Nov 2026 10:02:18 +0000",
-      "category": "general",
-      "score": 44.5,
-      "imageUrl": null
-    },
-    {
-      "title": "Latin America Sees Cyberattacks on Ports, Pipelines &amp; Manufacturing",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
-      "description": "From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region.",
-      "source": "Dark Reading",
-      "domain": "darkreading.com",
-      "pubDate": "Wed, 25 Nov 2026 14:00:00 GMT",
-      "category": "general",
-      "score": 41.5,
+      "score": 40,
       "imageUrl": null
     }
   ]
