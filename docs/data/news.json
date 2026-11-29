@@ -1,22 +1,22 @@
 {
   "metadata": {
-    "generated": "2026-11-28T16:36:46.085Z",
+    "generated": "2026-11-29T01:01:15.949Z",
     "timezone": "UTC",
     "windowDays": 3,
-    "totalArticles": 55,
-    "sources": 8,
+    "totalArticles": 46,
+    "sources": 7,
     "hasNewsAPI": false,
     "hasOpenAI": false
   },
   "summary": {
     "type": "extractive",
-    "content": "Today's selection covers 55 articles from 8 trusted sources, including 28 on Artificial Intelligence and 10 on Fraud/Cybersecurity.\n\n• **AI Spotlight**: OpenAI counter-sues Apple over alleged theft of trade secrets\n• **Companies in Focus**: Coverage includes developments from OpenAI, Google, Anthropic\n• **Security Alert**: Malwarebytes Antivirus: Get 50% off during Black Friday 2026\n• **Threat Landscape**: Today's coverage highlights ransomware, data breaches, malware\n• **Source Diversity**: Articles sourced from BBC Technology, BleepingComputer, TechCrunch, NY Times Tech, SecurityWeek and others\n• **Fresh Content**: 9 articles published in the last 24 hours",
-    "generated": "2026-11-28T16:36:46.085Z",
+    "content": "Today's selection covers 46 articles from 7 trusted sources, including 19 on Artificial Intelligence and 11 on Fraud/Cybersecurity.\n\n• **AI Spotlight**: OpenAI counter-sues Apple over alleged theft of trade secrets\n• **Companies in Focus**: Coverage includes developments from OpenAI, Google, Anthropic\n• **Security Alert**: College Board confirms data breach after unauthorized password changes\n• **Threat Landscape**: Today's coverage highlights ransomware, data breaches, malware\n• **Source Diversity**: Articles sourced from BBC Technology, TechCrunch, BleepingComputer, NY Times Tech, SecurityWeek and others\n• **Fresh Content**: 9 articles published in the last 24 hours",
+    "generated": "2026-11-29T01:01:15.949Z",
     "stats": {
-      "totalArticles": 55,
-      "aiArticles": 28,
-      "fraudArticles": 10,
-      "sources": 8,
+      "totalArticles": 46,
+      "aiArticles": 19,
+      "fraudArticles": 11,
+      "sources": 7,
       "todayCount": 9
     }
   },
@@ -29,7 +29,40 @@
       "domain": "bbc.com",
       "pubDate": "Sat, 28 Nov 2026 11:35:34 GMT",
       "category": "ai",
-      "score": 98.5,
+      "score": 94.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Sat, 28 Nov 2026 20:45:00 +0000",
+      "category": "ai",
+      "score": 94,
+      "imageUrl": null
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Sat, 28 Nov 2026 17:46:47 +0000",
+      "category": "ai",
+      "score": 92,
+      "imageUrl": null
+    },
+    {
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "description": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registra...",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Sat, 28 Nov 2026 12:45:59 -0500",
+      "category": "fraud",
+      "score": 83.6,
       "imageUrl": null
     },
     {
@@ -44,28 +77,6 @@
       "imageUrl": null
     },
     {
-      "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-      "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-      "description": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Thu, 26 Nov 2026 16:06:22 -0500",
-      "category": "ai",
-      "score": 82.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "description": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Sat, 28 Nov 2026 10:32:49 -0500",
-      "category": "both",
-      "score": 79.6,
-      "imageUrl": null
-    },
-    {
       "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
       "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
       "description": "With an official PC version potentially still months away, fans are getting impatient.",
@@ -75,40 +86,18 @@
       "category": "ai",
       "score": 79.5,
       "imageUrl": null
-    },
-    {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Sat, 28 Nov 2026 14:00:00 +0000",
-      "category": "ai",
-      "score": 79,
-      "imageUrl": null
     }
   ],
   "more": [
     {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "description": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Thu, 26 Nov 2026 20:03:54 +0000",
-      "category": "ai",
-      "score": 79,
-      "imageUrl": null
-    },
-    {
-      "title": "Asia made a big AI bet on Nvidia. What happens now?",
-      "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-      "description": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Thu, 26 Nov 2026 23:08:12 GMT",
-      "category": "ai",
-      "score": 77.5,
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "description": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Sat, 28 Nov 2026 10:32:49 -0500",
+      "category": "both",
+      "score": 77.6,
       "imageUrl": null
     },
     {
@@ -123,14 +112,14 @@
       "imageUrl": null
     },
     {
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "description": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 13:57:42 -0500",
-      "category": "fraud",
-      "score": 75.6,
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "category": "ai",
+      "score": 77,
       "imageUrl": null
     },
     {
@@ -140,17 +129,6 @@
       "source": "BleepingComputer",
       "domain": "bleepingcomputer.com",
       "pubDate": "Fri, 27 Nov 2026 10:00:10 -0500",
-      "category": "ai",
-      "score": 73.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-      "link": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-      "description": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid...",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Thu, 26 Nov 2026 12:15:27 -0500",
       "category": "ai",
       "score": 73.6,
       "imageUrl": null
@@ -178,23 +156,12 @@
       "imageUrl": null
     },
     {
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "description": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable...",
+      "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
+      "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
+      "description": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
       "source": "BleepingComputer",
       "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 12:06:13 -0500",
-      "category": "fraud",
-      "score": 72.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-      "link": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-      "description": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows...",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "pubDate": "2026-11-25T21:51:26.000Z",
+      "pubDate": "Thu, 26 Nov 2026 16:06:22 -0500",
       "category": "ai",
       "score": 70.6,
       "imageUrl": null
@@ -211,28 +178,6 @@
       "imageUrl": null
     },
     {
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "description": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Wed, 25 Nov 2026 20:03:27 +0000",
-      "category": "ai",
-      "score": 70,
-      "imageUrl": null
-    },
-    {
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "description": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model devel...",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Wed, 25 Nov 2026 19:44:24 +0000",
-      "category": "ai",
-      "score": 70,
-      "imageUrl": null
-    },
-    {
       "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
       "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
       "description": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate th...",
@@ -244,17 +189,6 @@
       "imageUrl": null
     },
     {
-      "title": "Pensions and benefits services still down after 'cyber incident'",
-      "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-      "description": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Sat, 28 Nov 2026 16:01:09 GMT",
-      "category": "general",
-      "score": 68.5,
-      "imageUrl": null
-    },
-    {
       "title": "Android’s DIY widgets are a bit of vibe-coding fun",
       "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
       "description": "Widgets, your way. | Photo: Allison Johnson / The Verge\t\n\nAside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus.\nWhat I need is a widget. It need...",
@@ -262,6 +196,17 @@
       "domain": "theverge.com",
       "pubDate": "2026-11-27T14:00:00.000Z",
       "category": "ai",
+      "score": 67.6,
+      "imageUrl": null
+    },
+    {
+      "title": "New Boston Scientific data breach exposes personal, medical info",
+      "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+      "description": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Fri, 27 Nov 2026 13:57:42 -0500",
+      "category": "fraud",
       "score": 67.6,
       "imageUrl": null
     },
@@ -288,6 +233,17 @@
       "imageUrl": null
     },
     {
+      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "description": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Thu, 26 Nov 2026 20:03:54 +0000",
+      "category": "ai",
+      "score": 67,
+      "imageUrl": null
+    },
+    {
       "title": "100,000 Potentially Impacted by Colorado Data Breach",
       "link": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
       "description": "Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data.\nThe post 100,000 Potentially Impacted by Colorado Data Breach appeared first on...",
@@ -296,6 +252,39 @@
       "pubDate": "Fri, 27 Nov 2026 09:30:54 +0000",
       "category": "fraud",
       "score": 67,
+      "imageUrl": null
+    },
+    {
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "description": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+      "source": "BBC Technology",
+      "domain": "bbc.com",
+      "pubDate": "Sat, 28 Nov 2026 16:01:09 GMT",
+      "category": "general",
+      "score": 66.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Asia made a big AI bet on Nvidia. What happens now?",
+      "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+      "description": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
+      "source": "BBC Technology",
+      "domain": "bbc.com",
+      "pubDate": "Thu, 26 Nov 2026 23:08:12 GMT",
+      "category": "ai",
+      "score": 65.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+      "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+      "description": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable...",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Fri, 27 Nov 2026 12:06:13 -0500",
+      "category": "fraud",
+      "score": 64.6,
       "imageUrl": null
     },
     {
@@ -310,14 +299,14 @@
       "imageUrl": null
     },
     {
-      "title": "Tech Now",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
-      "description": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Sat, 28 Nov 2026 01:00:00 GMT",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "description": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Phot...",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "pubDate": "2026-11-28T18:54:58.000Z",
       "category": "general",
-      "score": 64.5,
+      "score": 62.6,
       "imageUrl": null
     },
     {
@@ -332,67 +321,12 @@
       "imageUrl": null
     },
     {
-      "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-      "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-      "description": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several ot...",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "pubDate": "2026-11-25T17:44:51.000Z",
-      "category": "ai",
-      "score": 61.6,
-      "imageUrl": null
-    },
-    {
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "description": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 14:26:04 -0500",
-      "category": "general",
-      "score": 60.6,
-      "imageUrl": null
-    },
-    {
       "title": "Musk's plan to send a million SpaceX data satellites into space approved",
       "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
       "description": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
       "source": "BBC Technology",
       "domain": "bbc.com",
       "pubDate": "Thu, 26 Nov 2026 09:27:44 GMT",
-      "category": "ai",
-      "score": 59.5,
-      "imageUrl": null
-    },
-    {
-      "title": "Anthropic’s Stock Debut Could Hurt Tech Start-Ups",
-      "link": "https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html",
-      "description": "As the share price drops, it could act as a brake on Silicon Valley’s frenzied investing in younger companies.",
-      "source": "NY Times Tech",
-      "domain": "nytimes.com",
-      "pubDate": "Wed, 25 Nov 2026 21:30:58 +0000",
-      "category": "ai",
-      "score": 59.5,
-      "imageUrl": null
-    },
-    {
-      "title": "A Man in Denver Has Been Throwing Eggs at Waymo Vehicles",
-      "link": "https://www.nytimes.com/2026/11/25/us/waymo-denver-egg-throwing.html",
-      "description": "The man, who drove a Toyota Corolla from a fleet leased to Lyft drivers, used orange cones to trap the self-driving vehicles before pelting them with eggs, the police said. No charges have been filed.",
-      "source": "NY Times Tech",
-      "domain": "nytimes.com",
-      "pubDate": "Wed, 25 Nov 2026 21:36:35 +0000",
-      "category": "ai",
-      "score": 59.5,
-      "imageUrl": null
-    },
-    {
-      "title": "How to Talk to Your Family About A.I. Doom at Thanksgiving",
-      "link": "https://www.nytimes.com/2026/11/25/technology/thanksgiving-ai-doom-family.html",
-      "description": "For people steeped in the world of artificial intelligence, the topic could be a minefield at this year’s dinner.",
-      "source": "NY Times Tech",
-      "domain": "nytimes.com",
-      "pubDate": "Wed, 25 Nov 2026 22:44:56 +0000",
       "category": "ai",
       "score": 59.5,
       "imageUrl": null
@@ -420,28 +354,6 @@
       "imageUrl": null
     },
     {
-      "title": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
-      "link": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
-      "description": "FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information.\nThe post FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’ a...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Thu, 26 Nov 2026 17:06:55 +0000",
-      "category": "general",
-      "score": 58,
-      "imageUrl": null
-    },
-    {
-      "title": "Backblaze explains why it's sharing customer information with advertisers",
-      "link": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
-      "description": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
-      "source": "Ars Technica",
-      "domain": "arstechnica.com",
-      "pubDate": "Wed, 25 Nov 2026 18:38:29 +0000",
-      "category": "ai",
-      "score": 56.5,
-      "imageUrl": null
-    },
-    {
       "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
       "description": "A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
@@ -453,12 +365,12 @@
       "imageUrl": null
     },
     {
-      "title": "Why is there a shortage of 'wizard' elevator mechanics?",
-      "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
-      "description": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
+      "title": "Tech Now",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+      "description": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
       "source": "BBC Technology",
       "domain": "bbc.com",
-      "pubDate": "Fri, 27 Nov 2026 00:02:19 GMT",
+      "pubDate": "Sat, 28 Nov 2026 01:00:00 GMT",
       "category": "general",
       "score": 56.5,
       "imageUrl": null
@@ -497,28 +409,6 @@
       "imageUrl": null
     },
     {
-      "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-      "description": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional develop...",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Wed, 25 Nov 2026 18:11:46 +0000",
-      "category": "ai",
-      "score": 55,
-      "imageUrl": null
-    },
-    {
-      "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-      "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "description": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Wed, 25 Nov 2026 17:35:58 +0000",
-      "category": "ai",
-      "score": 55,
-      "imageUrl": null
-    },
-    {
       "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
       "link": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
       "description": "Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign.\nThe post Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Att...",
@@ -538,6 +428,17 @@
       "pubDate": "Fri, 27 Nov 2026 14:00:00 GMT",
       "category": "general",
       "score": 53.5,
+      "imageUrl": null
+    },
+    {
+      "title": "pCloud confirms password manager hack after suspicious login alerts",
+      "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+      "description": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Fri, 27 Nov 2026 14:26:04 -0500",
+      "category": "general",
+      "score": 52.6,
       "imageUrl": null
     },
     {
@@ -563,17 +464,6 @@
       "imageUrl": null
     },
     {
-      "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-      "link": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-      "description": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Thu, 26 Nov 2026 12:58:42 -0500",
-      "category": "general",
-      "score": 52.6,
-      "imageUrl": null
-    },
-    {
       "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
       "link": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
       "description": "Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root.\nThe post Critical Juniper Session Smart Conductor Flaw Exploited in Attacks appeared first...",
@@ -585,23 +475,12 @@
       "imageUrl": null
     },
     {
-      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-      "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "description": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Wed, 25 Nov 2026 22:44:32 +0000",
-      "category": "general",
-      "score": 46,
-      "imageUrl": null
-    },
-    {
-      "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-      "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-      "description": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Wed, 25 Nov 2026 19:54:57 +0000",
+      "title": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
+      "link": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
+      "description": "FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information.\nThe post FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’ a...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Thu, 26 Nov 2026 17:06:55 +0000",
       "category": "general",
       "score": 46,
       "imageUrl": null
@@ -615,6 +494,28 @@
       "pubDate": "Thu, 26 Nov 2026 09:12:26 +0000",
       "category": "general",
       "score": 46,
+      "imageUrl": null
+    },
+    {
+      "title": "Why is there a shortage of 'wizard' elevator mechanics?",
+      "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
+      "description": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
+      "source": "BBC Technology",
+      "domain": "bbc.com",
+      "pubDate": "Fri, 27 Nov 2026 00:02:19 GMT",
+      "category": "general",
+      "score": 44.5,
+      "imageUrl": null
+    },
+    {
+      "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
+      "link": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
+      "description": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Thu, 26 Nov 2026 12:58:42 -0500",
+      "category": "general",
+      "score": 40.6,
       "imageUrl": null
     },
     {
@@ -638,7 +539,40 @@
       "domain": "bbc.com",
       "pubDate": "Sat, 28 Nov 2026 11:35:34 GMT",
       "category": "ai",
-      "score": 98.5,
+      "score": 94.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Sat, 28 Nov 2026 20:45:00 +0000",
+      "category": "ai",
+      "score": 94,
+      "imageUrl": null
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Sat, 28 Nov 2026 17:46:47 +0000",
+      "category": "ai",
+      "score": 92,
+      "imageUrl": null
+    },
+    {
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "description": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registra...",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Sat, 28 Nov 2026 12:45:59 -0500",
+      "category": "fraud",
+      "score": 83.6,
       "imageUrl": null
     },
     {
@@ -653,28 +587,6 @@
       "imageUrl": null
     },
     {
-      "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-      "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-      "description": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Thu, 26 Nov 2026 16:06:22 -0500",
-      "category": "ai",
-      "score": 82.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "description": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Sat, 28 Nov 2026 10:32:49 -0500",
-      "category": "both",
-      "score": 79.6,
-      "imageUrl": null
-    },
-    {
       "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
       "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
       "description": "With an official PC version potentially still months away, fans are getting impatient.",
@@ -686,36 +598,14 @@
       "imageUrl": null
     },
     {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Sat, 28 Nov 2026 14:00:00 +0000",
-      "category": "ai",
-      "score": 79,
-      "imageUrl": null
-    },
-    {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "description": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Thu, 26 Nov 2026 20:03:54 +0000",
-      "category": "ai",
-      "score": 79,
-      "imageUrl": null
-    },
-    {
-      "title": "Asia made a big AI bet on Nvidia. What happens now?",
-      "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-      "description": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Thu, 26 Nov 2026 23:08:12 GMT",
-      "category": "ai",
-      "score": 77.5,
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "description": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Sat, 28 Nov 2026 10:32:49 -0500",
+      "category": "both",
+      "score": 77.6,
       "imageUrl": null
     },
     {
@@ -730,14 +620,14 @@
       "imageUrl": null
     },
     {
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "description": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 13:57:42 -0500",
-      "category": "fraud",
-      "score": 75.6,
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "category": "ai",
+      "score": 77,
       "imageUrl": null
     },
     {
@@ -747,17 +637,6 @@
       "source": "BleepingComputer",
       "domain": "bleepingcomputer.com",
       "pubDate": "Fri, 27 Nov 2026 10:00:10 -0500",
-      "category": "ai",
-      "score": 73.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-      "link": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-      "description": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid...",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Thu, 26 Nov 2026 12:15:27 -0500",
       "category": "ai",
       "score": 73.6,
       "imageUrl": null
@@ -785,23 +664,12 @@
       "imageUrl": null
     },
     {
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "description": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable...",
+      "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
+      "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
+      "description": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
       "source": "BleepingComputer",
       "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 12:06:13 -0500",
-      "category": "fraud",
-      "score": 72.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-      "link": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-      "description": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows...",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "pubDate": "2026-11-25T21:51:26.000Z",
+      "pubDate": "Thu, 26 Nov 2026 16:06:22 -0500",
       "category": "ai",
       "score": 70.6,
       "imageUrl": null
@@ -818,28 +686,6 @@
       "imageUrl": null
     },
     {
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "description": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Wed, 25 Nov 2026 20:03:27 +0000",
-      "category": "ai",
-      "score": 70,
-      "imageUrl": null
-    },
-    {
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "description": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model devel...",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Wed, 25 Nov 2026 19:44:24 +0000",
-      "category": "ai",
-      "score": 70,
-      "imageUrl": null
-    },
-    {
       "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
       "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
       "description": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate th...",
@@ -851,17 +697,6 @@
       "imageUrl": null
     },
     {
-      "title": "Pensions and benefits services still down after 'cyber incident'",
-      "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-      "description": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Sat, 28 Nov 2026 16:01:09 GMT",
-      "category": "general",
-      "score": 68.5,
-      "imageUrl": null
-    },
-    {
       "title": "Android’s DIY widgets are a bit of vibe-coding fun",
       "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
       "description": "Widgets, your way. | Photo: Allison Johnson / The Verge\t\n\nAside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus.\nWhat I need is a widget. It need...",
@@ -869,6 +704,17 @@
       "domain": "theverge.com",
       "pubDate": "2026-11-27T14:00:00.000Z",
       "category": "ai",
+      "score": 67.6,
+      "imageUrl": null
+    },
+    {
+      "title": "New Boston Scientific data breach exposes personal, medical info",
+      "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+      "description": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Fri, 27 Nov 2026 13:57:42 -0500",
+      "category": "fraud",
       "score": 67.6,
       "imageUrl": null
     },
@@ -895,6 +741,17 @@
       "imageUrl": null
     },
     {
+      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "description": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Thu, 26 Nov 2026 20:03:54 +0000",
+      "category": "ai",
+      "score": 67,
+      "imageUrl": null
+    },
+    {
       "title": "100,000 Potentially Impacted by Colorado Data Breach",
       "link": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
       "description": "Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data.\nThe post 100,000 Potentially Impacted by Colorado Data Breach appeared first on...",
@@ -903,6 +760,39 @@
       "pubDate": "Fri, 27 Nov 2026 09:30:54 +0000",
       "category": "fraud",
       "score": 67,
+      "imageUrl": null
+    },
+    {
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "description": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+      "source": "BBC Technology",
+      "domain": "bbc.com",
+      "pubDate": "Sat, 28 Nov 2026 16:01:09 GMT",
+      "category": "general",
+      "score": 66.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Asia made a big AI bet on Nvidia. What happens now?",
+      "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+      "description": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
+      "source": "BBC Technology",
+      "domain": "bbc.com",
+      "pubDate": "Thu, 26 Nov 2026 23:08:12 GMT",
+      "category": "ai",
+      "score": 65.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+      "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+      "description": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable...",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Fri, 27 Nov 2026 12:06:13 -0500",
+      "category": "fraud",
+      "score": 64.6,
       "imageUrl": null
     },
     {
@@ -917,14 +807,14 @@
       "imageUrl": null
     },
     {
-      "title": "Tech Now",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
-      "description": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Sat, 28 Nov 2026 01:00:00 GMT",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "description": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Phot...",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "pubDate": "2026-11-28T18:54:58.000Z",
       "category": "general",
-      "score": 64.5,
+      "score": 62.6,
       "imageUrl": null
     },
     {
@@ -939,67 +829,12 @@
       "imageUrl": null
     },
     {
-      "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-      "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-      "description": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several ot...",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "pubDate": "2026-11-25T17:44:51.000Z",
-      "category": "ai",
-      "score": 61.6,
-      "imageUrl": null
-    },
-    {
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "description": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Fri, 27 Nov 2026 14:26:04 -0500",
-      "category": "general",
-      "score": 60.6,
-      "imageUrl": null
-    },
-    {
       "title": "Musk's plan to send a million SpaceX data satellites into space approved",
       "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
       "description": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
       "source": "BBC Technology",
       "domain": "bbc.com",
       "pubDate": "Thu, 26 Nov 2026 09:27:44 GMT",
-      "category": "ai",
-      "score": 59.5,
-      "imageUrl": null
-    },
-    {
-      "title": "Anthropic’s Stock Debut Could Hurt Tech Start-Ups",
-      "link": "https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html",
-      "description": "As the share price drops, it could act as a brake on Silicon Valley’s frenzied investing in younger companies.",
-      "source": "NY Times Tech",
-      "domain": "nytimes.com",
-      "pubDate": "Wed, 25 Nov 2026 21:30:58 +0000",
-      "category": "ai",
-      "score": 59.5,
-      "imageUrl": null
-    },
-    {
-      "title": "A Man in Denver Has Been Throwing Eggs at Waymo Vehicles",
-      "link": "https://www.nytimes.com/2026/11/25/us/waymo-denver-egg-throwing.html",
-      "description": "The man, who drove a Toyota Corolla from a fleet leased to Lyft drivers, used orange cones to trap the self-driving vehicles before pelting them with eggs, the police said. No charges have been filed.",
-      "source": "NY Times Tech",
-      "domain": "nytimes.com",
-      "pubDate": "Wed, 25 Nov 2026 21:36:35 +0000",
-      "category": "ai",
-      "score": 59.5,
-      "imageUrl": null
-    },
-    {
-      "title": "How to Talk to Your Family About A.I. Doom at Thanksgiving",
-      "link": "https://www.nytimes.com/2026/11/25/technology/thanksgiving-ai-doom-family.html",
-      "description": "For people steeped in the world of artificial intelligence, the topic could be a minefield at this year’s dinner.",
-      "source": "NY Times Tech",
-      "domain": "nytimes.com",
-      "pubDate": "Wed, 25 Nov 2026 22:44:56 +0000",
       "category": "ai",
       "score": 59.5,
       "imageUrl": null
@@ -1027,28 +862,6 @@
       "imageUrl": null
     },
     {
-      "title": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
-      "link": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
-      "description": "FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information.\nThe post FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’ a...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Thu, 26 Nov 2026 17:06:55 +0000",
-      "category": "general",
-      "score": 58,
-      "imageUrl": null
-    },
-    {
-      "title": "Backblaze explains why it's sharing customer information with advertisers",
-      "link": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
-      "description": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
-      "source": "Ars Technica",
-      "domain": "arstechnica.com",
-      "pubDate": "Wed, 25 Nov 2026 18:38:29 +0000",
-      "category": "ai",
-      "score": 56.5,
-      "imageUrl": null
-    },
-    {
       "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
       "description": "A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
@@ -1060,12 +873,12 @@
       "imageUrl": null
     },
     {
-      "title": "Why is there a shortage of 'wizard' elevator mechanics?",
-      "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
-      "description": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
+      "title": "Tech Now",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+      "description": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
       "source": "BBC Technology",
       "domain": "bbc.com",
-      "pubDate": "Fri, 27 Nov 2026 00:02:19 GMT",
+      "pubDate": "Sat, 28 Nov 2026 01:00:00 GMT",
       "category": "general",
       "score": 56.5,
       "imageUrl": null
@@ -1104,28 +917,6 @@
       "imageUrl": null
     },
     {
-      "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-      "description": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional develop...",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Wed, 25 Nov 2026 18:11:46 +0000",
-      "category": "ai",
-      "score": 55,
-      "imageUrl": null
-    },
-    {
-      "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-      "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "description": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Wed, 25 Nov 2026 17:35:58 +0000",
-      "category": "ai",
-      "score": 55,
-      "imageUrl": null
-    },
-    {
       "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
       "link": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
       "description": "Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign.\nThe post Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Att...",
@@ -1145,6 +936,17 @@
       "pubDate": "Fri, 27 Nov 2026 14:00:00 GMT",
       "category": "general",
       "score": 53.5,
+      "imageUrl": null
+    },
+    {
+      "title": "pCloud confirms password manager hack after suspicious login alerts",
+      "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+      "description": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Fri, 27 Nov 2026 14:26:04 -0500",
+      "category": "general",
+      "score": 52.6,
       "imageUrl": null
     },
     {
@@ -1170,17 +972,6 @@
       "imageUrl": null
     },
     {
-      "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-      "link": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-      "description": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Thu, 26 Nov 2026 12:58:42 -0500",
-      "category": "general",
-      "score": 52.6,
-      "imageUrl": null
-    },
-    {
       "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
       "link": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
       "description": "Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root.\nThe post Critical Juniper Session Smart Conductor Flaw Exploited in Attacks appeared first...",
@@ -1192,23 +983,12 @@
       "imageUrl": null
     },
     {
-      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-      "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "description": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Wed, 25 Nov 2026 22:44:32 +0000",
-      "category": "general",
-      "score": 46,
-      "imageUrl": null
-    },
-    {
-      "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-      "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-      "description": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Wed, 25 Nov 2026 19:54:57 +0000",
+      "title": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
+      "link": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
+      "description": "FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information.\nThe post FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’ a...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Thu, 26 Nov 2026 17:06:55 +0000",
       "category": "general",
       "score": 46,
       "imageUrl": null
@@ -1222,6 +1002,28 @@
       "pubDate": "Thu, 26 Nov 2026 09:12:26 +0000",
       "category": "general",
       "score": 46,
+      "imageUrl": null
+    },
+    {
+      "title": "Why is there a shortage of 'wizard' elevator mechanics?",
+      "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
+      "description": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
+      "source": "BBC Technology",
+      "domain": "bbc.com",
+      "pubDate": "Fri, 27 Nov 2026 00:02:19 GMT",
+      "category": "general",
+      "score": 44.5,
+      "imageUrl": null
+    },
+    {
+      "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
+      "link": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
+      "description": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Thu, 26 Nov 2026 12:58:42 -0500",
+      "category": "general",
+      "score": 40.6,
       "imageUrl": null
     },
     {
