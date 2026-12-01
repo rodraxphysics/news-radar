@@ -1,26 +1,94 @@
 {
   "metadata": {
-    "generated": "2026-11-30T20:47:17.719Z",
+    "generated": "2026-12-01T14:10:00.996Z",
     "timezone": "UTC",
     "windowDays": 3,
-    "totalArticles": 57,
+    "totalArticles": 75,
     "sources": 8,
     "hasNewsAPI": false,
     "hasOpenAI": false
   },
   "summary": {
     "type": "extractive",
-    "content": "Today's selection covers 57 articles from 8 trusted sources, including 41 on Artificial Intelligence and 11 on Fraud/Cybersecurity.\n\n• **AI Spotlight**: OpenAI countersues Apple for allegedly stealing trade secrets\n• **Companies in Focus**: Coverage includes developments from OpenAI, Google, Anthropic\n• **Security Alert**: Boston Scientific Data Breach Exposes 177,000 People\n• **Threat Landscape**: Today's coverage highlights phishing, data breaches, malware\n• **Source Diversity**: Articles sourced from The Verge, TechCrunch, BBC Technology, SecurityWeek, NY Times Tech and others\n• **Fresh Content**: 43 articles published in the last 24 hours",
-    "generated": "2026-11-30T20:47:17.719Z",
+    "content": "Today's selection covers 75 articles from 8 trusted sources, including 55 on Artificial Intelligence and 14 on Fraud/Cybersecurity.\n\n• **AI Spotlight**: Anthropic says it has found theoretical weaknesses in encryption technology\n• **Companies in Focus**: Coverage includes developments from OpenAI, Google, Anthropic\n• **Security Alert**: Android Fraud Toolkit Puts 182 Banks in Crosshairs\n• **Threat Landscape**: Today's coverage highlights data breaches, malware\n• **Source Diversity**: Articles sourced from BBC Technology, TechCrunch, SecurityWeek, Dark Reading, The Verge and others\n• **Fresh Content**: 57 articles published in the last 24 hours",
+    "generated": "2026-12-01T14:10:00.996Z",
     "stats": {
-      "totalArticles": 57,
-      "aiArticles": 41,
-      "fraudArticles": 11,
+      "totalArticles": 75,
+      "aiArticles": 55,
+      "fraudArticles": 14,
       "sources": 8,
-      "todayCount": 43
+      "todayCount": 57
     }
   },
   "top": [
+    {
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "description": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+      "source": "BBC Technology",
+      "domain": "bbc.com",
+      "pubDate": "Tue, 01 Dec 2026 08:40:34 GMT",
+      "category": "ai",
+      "score": 98.5,
+      "imageUrl": null
+    },
+    {
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "link": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "description": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
+      "category": "ai",
+      "score": 94,
+      "imageUrl": null
+    },
+    {
+      "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+      "link": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+      "description": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign.\nThe post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Tue, 01 Dec 2026 13:17:08 +0000",
+      "category": "ai",
+      "score": 94,
+      "imageUrl": null
+    },
+    {
+      "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+      "link": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+      "description": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards.\nThe post Anthropic Delays the Training of Its Latest AI Mod...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Tue, 01 Dec 2026 06:56:20 +0000",
+      "category": "ai",
+      "score": 92,
+      "imageUrl": null
+    },
+    {
+      "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+      "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+      "description": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
+      "source": "Dark Reading",
+      "domain": "darkreading.com",
+      "pubDate": "Mon, 30 Nov 2026 22:09:52 GMT",
+      "category": "fraud",
+      "score": 91.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "description": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. T...",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "pubDate": "2026-11-30T23:06:28.000Z",
+      "category": "ai",
+      "score": 90.6,
+      "imageUrl": null
+    }
+  ],
+  "more": [
     {
       "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
@@ -29,7 +97,7 @@
       "domain": "theverge.com",
       "pubDate": "2026-11-30T19:14:07.000Z",
       "category": "ai",
-      "score": 94.6,
+      "score": 90.6,
       "imageUrl": null
     },
     {
@@ -40,7 +108,7 @@
       "domain": "theverge.com",
       "pubDate": "2026-11-30T15:15:41.000Z",
       "category": "ai",
-      "score": 94.6,
+      "score": 90.6,
       "imageUrl": null
     },
     {
@@ -51,7 +119,18 @@
       "domain": "theverge.com",
       "pubDate": "2026-11-30T15:10:04.000Z",
       "category": "ai",
-      "score": 94.6,
+      "score": 90.6,
+      "imageUrl": null
+    },
+    {
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "description": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Mon, 30 Nov 2026 21:17:40 +0000",
+      "category": "ai",
+      "score": 90,
       "imageUrl": null
     },
     {
@@ -62,7 +141,7 @@
       "domain": "techcrunch.com",
       "pubDate": "Mon, 30 Nov 2026 20:09:28 +0000",
       "category": "ai",
-      "score": 94,
+      "score": 90,
       "imageUrl": null
     },
     {
@@ -73,31 +152,7 @@
       "domain": "techcrunch.com",
       "pubDate": "Mon, 30 Nov 2026 15:59:45 +0000",
       "category": "ai",
-      "score": 94,
-      "imageUrl": null
-    },
-    {
-      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-      "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-      "description": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Mon, 30 Nov 2026 10:17:10 GMT",
-      "category": "ai",
-      "score": 93.5,
-      "imageUrl": null
-    }
-  ],
-  "more": [
-    {
-      "title": "Boston Scientific Data Breach Exposes 177,000 People",
-      "link": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-      "description": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. \nThe post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Mon, 30 Nov 2026 10:02:45 +0000",
-      "category": "fraud",
-      "score": 92,
+      "score": 90,
       "imageUrl": null
     },
     {
@@ -108,7 +163,51 @@
       "domain": "theverge.com",
       "pubDate": "2026-11-30T15:03:11.000Z",
       "category": "ai",
-      "score": 91.6,
+      "score": 87.6,
+      "imageUrl": null
+    },
+    {
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "description": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+      "source": "BBC Technology",
+      "domain": "bbc.com",
+      "pubDate": "Tue, 01 Dec 2026 12:44:26 GMT",
+      "category": "ai",
+      "score": 83.5,
+      "imageUrl": null
+    },
+    {
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "description": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+      "source": "BBC Technology",
+      "domain": "bbc.com",
+      "pubDate": "Tue, 01 Dec 2026 10:22:28 GMT",
+      "category": "fraud",
+      "score": 83.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "description": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "source": "BBC Technology",
+      "domain": "bbc.com",
+      "pubDate": "Mon, 30 Nov 2026 10:17:10 GMT",
+      "category": "ai",
+      "score": 83.5,
+      "imageUrl": null
+    },
+    {
+      "title": "The Next Way to Talk to A.I. Might Be Not Talking at All",
+      "link": "https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html",
+      "description": "A San Francisco start-up has raised $93.5 million for headphones that turn silently mouthed words into text, joining Apple in a race to make dictation silent.",
+      "source": "NY Times Tech",
+      "domain": "nytimes.com",
+      "pubDate": "Tue, 01 Dec 2026 10:03:57 +0000",
+      "category": "ai",
+      "score": 83.5,
       "imageUrl": null
     },
     {
@@ -119,7 +218,7 @@
       "domain": "techcrunch.com",
       "pubDate": "Mon, 30 Nov 2026 16:15:45 +0000",
       "category": "ai",
-      "score": 85,
+      "score": 81,
       "imageUrl": null
     },
     {
@@ -130,7 +229,40 @@
       "domain": "techcrunch.com",
       "pubDate": "Mon, 30 Nov 2026 15:45:19 +0000",
       "category": "ai",
-      "score": 85,
+      "score": 81,
+      "imageUrl": null
+    },
+    {
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "description": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said i...",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "pubDate": "2026-12-01T11:48:41.000Z",
+      "category": "ai",
+      "score": 79.6,
+      "imageUrl": null
+    },
+    {
+      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "description": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Tue, 01 Dec 2026 06:56:28 -0500",
+      "category": "fraud",
+      "score": 79.6,
+      "imageUrl": null
+    },
+    {
+      "title": "CISA warns of hackers using AI tools to target federal agencies",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Tue, 01 Dec 2026 05:47:28 -0500",
+      "category": "ai",
+      "score": 79.6,
       "imageUrl": null
     },
     {
@@ -141,7 +273,7 @@
       "domain": "bbc.com",
       "pubDate": "Mon, 30 Nov 2026 18:23:03 GMT",
       "category": "ai",
-      "score": 83.5,
+      "score": 79.5,
       "imageUrl": null
     },
     {
@@ -150,9 +282,9 @@
       "description": "The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.",
       "source": "NY Times Tech",
       "domain": "nytimes.com",
-      "pubDate": "Mon, 30 Nov 2026 20:04:36 +0000",
+      "pubDate": "Mon, 30 Nov 2026 22:12:39 +0000",
       "category": "ai",
-      "score": 83.5,
+      "score": 79.5,
       "imageUrl": null
     },
     {
@@ -163,18 +295,117 @@
       "domain": "nytimes.com",
       "pubDate": "Mon, 30 Nov 2026 15:11:32 +0000",
       "category": "ai",
-      "score": 83.5,
+      "score": 79.5,
       "imageUrl": null
     },
     {
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "description": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees i...",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "pubDate": "2026-11-29T21:43:48.000Z",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "description": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals...",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
       "category": "ai",
-      "score": 81.6,
+      "score": 79,
+      "imageUrl": null
+    },
+    {
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "description": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Tue, 01 Dec 2026 08:30:00 +0000",
+      "category": "ai",
+      "score": 79,
+      "imageUrl": null
+    },
+    {
+      "title": "easyDNS Data Breach Impacts Customer Information",
+      "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+      "description": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes.\nThe post easyDNS Data Breach Impacts Customer Information appeared first on Security...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Tue, 01 Dec 2026 13:37:38 +0000",
+      "category": "both",
+      "score": 79,
+      "imageUrl": null
+    },
+    {
+      "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+      "link": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+      "description": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks.\nThe post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWee...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Tue, 01 Dec 2026 13:27:50 +0000",
+      "category": "ai",
+      "score": 79,
+      "imageUrl": null
+    },
+    {
+      "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+      "link": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+      "description": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials.\nThe post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Tue, 01 Dec 2026 11:22:16 +0000",
+      "category": "ai",
+      "score": 79,
+      "imageUrl": null
+    },
+    {
+      "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+      "link": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+      "description": "The Office of the Chief Information Officer said the activity was detected over the past several weeks.\nThe post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Tue, 01 Dec 2026 11:11:46 +0000",
+      "category": "ai",
+      "score": 79,
+      "imageUrl": null
+    },
+    {
+      "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+      "link": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+      "description": "Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information.\nThe post Hackers Exfiltrate Data From Japanese Power Giant JE...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Tue, 01 Dec 2026 09:01:01 +0000",
+      "category": "ai",
+      "score": 79,
+      "imageUrl": null
+    },
+    {
+      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+      "description": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising custom...",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Tue, 01 Dec 2026 02:00:00 -0500",
+      "category": "ai",
+      "score": 77.6,
+      "imageUrl": null
+    },
+    {
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "description": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Tue, 01 Dec 2026 08:00:00 +0000",
+      "category": "ai",
+      "score": 77,
+      "imageUrl": null
+    },
+    {
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [....",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Tue, 01 Dec 2026 08:08:08 -0500",
+      "category": "fraud",
+      "score": 76.6,
       "imageUrl": null
     },
     {
@@ -185,7 +416,18 @@
       "domain": "arstechnica.com",
       "pubDate": "Mon, 30 Nov 2026 20:13:36 +0000",
       "category": "ai",
-      "score": 80.5,
+      "score": 76.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+      "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+      "description": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test.",
+      "source": "Dark Reading",
+      "domain": "darkreading.com",
+      "pubDate": "Mon, 30 Nov 2026 23:02:20 GMT",
+      "category": "ai",
+      "score": 76.5,
       "imageUrl": null
     },
     {
@@ -196,7 +438,7 @@
       "domain": "darkreading.com",
       "pubDate": "Mon, 30 Nov 2026 19:36:32 GMT",
       "category": "ai",
-      "score": 80.5,
+      "score": 76.5,
       "imageUrl": null
     },
     {
@@ -207,7 +449,7 @@
       "domain": "darkreading.com",
       "pubDate": "Mon, 30 Nov 2026 19:15:23 GMT",
       "category": "both",
-      "score": 80.5,
+      "score": 76.5,
       "imageUrl": null
     },
     {
@@ -218,7 +460,18 @@
       "domain": "darkreading.com",
       "pubDate": "Mon, 30 Nov 2026 15:48:50 GMT",
       "category": "both",
-      "score": 80.5,
+      "score": 76.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+      "link": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+      "description": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution.\nThe post Critical WordPress WP Rocket Vulnerability Exploited Da...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Tue, 01 Dec 2026 10:59:57 +0000",
+      "category": "fraud",
+      "score": 76,
       "imageUrl": null
     },
     {
@@ -229,7 +482,18 @@
       "domain": "theverge.com",
       "pubDate": "2026-11-30T20:32:52.000Z",
       "category": "both",
-      "score": 79.6,
+      "score": 75.6,
+      "imageUrl": null
+    },
+    {
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "description": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [....",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Mon, 30 Nov 2026 16:26:26 -0500",
+      "category": "ai",
+      "score": 75.6,
       "imageUrl": null
     },
     {
@@ -240,7 +504,7 @@
       "domain": "bleepingcomputer.com",
       "pubDate": "Mon, 30 Nov 2026 15:18:59 -0500",
       "category": "both",
-      "score": 79.6,
+      "score": 75.6,
       "imageUrl": null
     },
     {
@@ -251,7 +515,7 @@
       "domain": "bleepingcomputer.com",
       "pubDate": "Mon, 30 Nov 2026 10:01:11 -0500",
       "category": "ai",
-      "score": 79.6,
+      "score": 75.6,
       "imageUrl": null
     },
     {
@@ -262,7 +526,7 @@
       "domain": "techcrunch.com",
       "pubDate": "Mon, 30 Nov 2026 17:00:00 +0000",
       "category": "ai",
-      "score": 79,
+      "score": 75,
       "imageUrl": null
     },
     {
@@ -273,7 +537,7 @@
       "domain": "techcrunch.com",
       "pubDate": "Mon, 30 Nov 2026 16:44:41 +0000",
       "category": "ai",
-      "score": 79,
+      "score": 75,
       "imageUrl": null
     },
     {
@@ -284,73 +548,7 @@
       "domain": "techcrunch.com",
       "pubDate": "Mon, 30 Nov 2026 15:05:53 +0000",
       "category": "ai",
-      "score": 79,
-      "imageUrl": null
-    },
-    {
-      "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
-      "link": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
-      "description": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it.\nThe post pCloud Says Hackers Accessed Encrypted Password Manager Data...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Mon, 30 Nov 2026 18:55:41 +0000",
-      "category": "ai",
-      "score": 79,
-      "imageUrl": null
-    },
-    {
-      "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
-      "link": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
-      "description": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases.\nThe post SAT Administrator College Board Breached in AI-...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Mon, 30 Nov 2026 18:27:07 +0000",
-      "category": "ai",
-      "score": 79,
-      "imageUrl": null
-    },
-    {
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "description": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Qui...",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "pubDate": "2026-11-30T13:14:30.000Z",
-      "category": "ai",
-      "score": 77.6,
-      "imageUrl": null
-    },
-    {
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-      "description": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Mon, 30 Nov 2026 07:39:54 -0500",
-      "category": "ai",
-      "score": 77.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Com group leader gets 14.5 years for blackmailing young girls",
-      "link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-      "description": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of youn...",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Mon, 30 Nov 2026 06:24:10 -0500",
-      "category": "both",
-      "score": 77.6,
-      "imageUrl": null
-    },
-    {
-      "title": "easyDNS data breach exposes customer personal info, AWS keys",
-      "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-      "description": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Mon, 30 Nov 2026 03:53:56 -0500",
-      "category": "both",
-      "score": 77.6,
+      "score": 75,
       "imageUrl": null
     },
     {
@@ -361,7 +559,7 @@
       "domain": "techcrunch.com",
       "pubDate": "Mon, 30 Nov 2026 14:23:06 +0000",
       "category": "ai",
-      "score": 77,
+      "score": 75,
       "imageUrl": null
     },
     {
@@ -372,29 +570,40 @@
       "domain": "techcrunch.com",
       "pubDate": "Mon, 30 Nov 2026 14:11:43 +0000",
       "category": "ai",
-      "score": 77,
+      "score": 75,
       "imageUrl": null
     },
     {
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "description": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Mon, 30 Nov 2026 13:47:50 +0000",
-      "category": "ai",
-      "score": 77,
-      "imageUrl": null
-    },
-    {
-      "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
-      "link": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
-      "description": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption.\nThe post Quantum and Cybersecurity – Everything You Wanted to Know, b...",
+      "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+      "link": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+      "description": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it.\nThe post pCloud Says Hackers Accessed Encrypted Password Manager Data...",
       "source": "SecurityWeek",
       "domain": "securityweek.com",
-      "pubDate": "Mon, 30 Nov 2026 12:00:00 +0000",
+      "pubDate": "Mon, 30 Nov 2026 18:55:41 +0000",
       "category": "ai",
-      "score": 77,
+      "score": 75,
+      "imageUrl": null
+    },
+    {
+      "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+      "link": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+      "description": "The Silicon Valley A.I. chip maker favored business as usual over U.S. policies designed to limit China, according to an examination by The New York Times.",
+      "source": "NY Times Tech",
+      "domain": "nytimes.com",
+      "pubDate": "Tue, 01 Dec 2026 10:04:04 +0000",
+      "category": "general",
+      "score": 74.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "description": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees i...",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "pubDate": "2026-11-29T21:43:48.000Z",
+      "category": "ai",
+      "score": 73.6,
       "imageUrl": null
     },
     {
@@ -405,29 +614,7 @@
       "domain": "securityweek.com",
       "pubDate": "Mon, 30 Nov 2026 18:38:45 +0000",
       "category": "fraud",
-      "score": 76,
-      "imageUrl": null
-    },
-    {
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "description": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Sun, 29 Nov 2026 21:29:31 +0000",
-      "category": "ai",
-      "score": 75,
-      "imageUrl": null
-    },
-    {
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "description": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Sat, 28 Nov 2026 11:35:34 GMT",
-      "category": "ai",
-      "score": 74.5,
+      "score": 72,
       "imageUrl": null
     },
     {
@@ -438,18 +625,7 @@
       "domain": "nytimes.com",
       "pubDate": "Mon, 30 Nov 2026 16:08:48 +0000",
       "category": "general",
-      "score": 74.5,
-      "imageUrl": null
-    },
-    {
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "description": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Mon, 30 Nov 2026 11:20:14 -0500",
-      "category": "general",
-      "score": 70.6,
+      "score": 70.5,
       "imageUrl": null
     },
     {
@@ -475,6 +651,50 @@
       "imageUrl": null
     },
     {
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "description": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Qui...",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "pubDate": "2026-11-30T13:14:30.000Z",
+      "category": "ai",
+      "score": 67.6,
+      "imageUrl": null
+    },
+    {
+      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "description": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Mon, 30 Nov 2026 07:39:54 -0500",
+      "category": "ai",
+      "score": 67.6,
+      "imageUrl": null
+    },
+    {
+      "title": "Com group leader gets 14.5 years for blackmailing young girls",
+      "link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+      "description": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of youn...",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Mon, 30 Nov 2026 06:24:10 -0500",
+      "category": "both",
+      "score": 67.6,
+      "imageUrl": null
+    },
+    {
+      "title": "easyDNS data breach exposes customer personal info, AWS keys",
+      "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "description": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Mon, 30 Nov 2026 03:53:56 -0500",
+      "category": "both",
+      "score": 67.6,
+      "imageUrl": null
+    },
+    {
       "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
       "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
       "description": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
@@ -486,14 +706,69 @@
       "imageUrl": null
     },
     {
-      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-      "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-      "description": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council.\nThe post Hackers Got Into the Air Force Cloud Computing System but Critical Parts No...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Sun, 29 Nov 2026 08:30:58 +0000",
+      "title": "The CISO's Evolving Role: From Risk to Resilience",
+      "link": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+      "description": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber...",
+      "source": "Dark Reading",
+      "domain": "darkreading.com",
+      "pubDate": "Mon, 30 Nov 2026 20:48:18 GMT",
+      "category": "general",
+      "score": 67.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "description": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Mon, 30 Nov 2026 13:47:50 +0000",
       "category": "ai",
       "score": 67,
+      "imageUrl": null
+    },
+    {
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "description": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Sun, 29 Nov 2026 21:29:31 +0000",
+      "category": "ai",
+      "score": 67,
+      "imageUrl": null
+    },
+    {
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "description": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Mon, 30 Nov 2026 11:20:14 -0500",
+      "category": "general",
+      "score": 66.6,
+      "imageUrl": null
+    },
+    {
+      "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
+      "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+      "description": "\"We made our accounting folks extremely ecstatic.\"",
+      "source": "Ars Technica",
+      "domain": "arstechnica.com",
+      "pubDate": "Mon, 30 Nov 2026 23:29:26 +0000",
+      "category": "general",
+      "score": 61.5,
+      "imageUrl": null
+    },
+    {
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "description": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) co...",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Mon, 30 Nov 2026 18:16:29 -0500",
+      "category": "general",
+      "score": 60.6,
       "imageUrl": null
     },
     {
@@ -504,7 +779,7 @@
       "domain": "nytimes.com",
       "pubDate": "Mon, 30 Nov 2026 02:41:43 +0000",
       "category": "general",
-      "score": 64.5,
+      "score": 56.5,
       "imageUrl": null
     },
     {
@@ -515,7 +790,7 @@
       "domain": "bleepingcomputer.com",
       "pubDate": "Mon, 30 Nov 2026 08:08:08 -0500",
       "category": "general",
-      "score": 62.6,
+      "score": 52.6,
       "imageUrl": null
     },
     {
@@ -526,18 +801,7 @@
       "domain": "bleepingcomputer.com",
       "pubDate": "Mon, 30 Nov 2026 05:10:14 -0500",
       "category": "general",
-      "score": 62.6,
-      "imageUrl": null
-    },
-    {
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "description": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registra...",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Sat, 28 Nov 2026 12:45:59 -0500",
-      "category": "fraud",
-      "score": 61.6,
+      "score": 52.6,
       "imageUrl": null
     },
     {
@@ -548,62 +812,7 @@
       "domain": "techcrunch.com",
       "pubDate": "Sun, 29 Nov 2026 21:54:57 +0000",
       "category": "general",
-      "score": 60,
-      "imageUrl": null
-    },
-    {
-      "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-      "link": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-      "description": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack.\nThe post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattac...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Mon, 30 Nov 2026 08:22:53 +0000",
-      "category": "general",
-      "score": 60,
-      "imageUrl": null
-    },
-    {
-      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-      "description": "With an official PC version potentially still months away, fans are getting impatient.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Sat, 28 Nov 2026 01:30:50 GMT",
-      "category": "ai",
-      "score": 59.5,
-      "imageUrl": null
-    },
-    {
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "description": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Sat, 28 Nov 2026 10:32:49 -0500",
-      "category": "both",
-      "score": 55.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Sat, 28 Nov 2026 14:00:00 +0000",
-      "category": "ai",
-      "score": 55,
-      "imageUrl": null
-    },
-    {
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "description": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations....",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Sun, 29 Nov 2026 09:20:29 -0500",
-      "category": "general",
-      "score": 52.6,
+      "score": 52,
       "imageUrl": null
     },
     {
@@ -624,17 +833,6 @@
       "source": "BBC Technology",
       "domain": "bbc.com",
       "pubDate": "Sat, 28 Nov 2026 16:01:09 GMT",
-      "category": "general",
-      "score": 44.5,
-      "imageUrl": null
-    },
-    {
-      "title": "Tech Now",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
-      "description": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Sat, 28 Nov 2026 01:00:00 GMT",
       "category": "general",
       "score": 44.5,
       "imageUrl": null
@@ -653,6 +851,72 @@
   ],
   "all": [
     {
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "description": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+      "source": "BBC Technology",
+      "domain": "bbc.com",
+      "pubDate": "Tue, 01 Dec 2026 08:40:34 GMT",
+      "category": "ai",
+      "score": 98.5,
+      "imageUrl": null
+    },
+    {
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "link": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "description": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
+      "category": "ai",
+      "score": 94,
+      "imageUrl": null
+    },
+    {
+      "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+      "link": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+      "description": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign.\nThe post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Tue, 01 Dec 2026 13:17:08 +0000",
+      "category": "ai",
+      "score": 94,
+      "imageUrl": null
+    },
+    {
+      "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+      "link": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+      "description": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards.\nThe post Anthropic Delays the Training of Its Latest AI Mod...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Tue, 01 Dec 2026 06:56:20 +0000",
+      "category": "ai",
+      "score": 92,
+      "imageUrl": null
+    },
+    {
+      "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+      "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+      "description": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
+      "source": "Dark Reading",
+      "domain": "darkreading.com",
+      "pubDate": "Mon, 30 Nov 2026 22:09:52 GMT",
+      "category": "fraud",
+      "score": 91.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "description": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. T...",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "pubDate": "2026-11-30T23:06:28.000Z",
+      "category": "ai",
+      "score": 90.6,
+      "imageUrl": null
+    },
+    {
       "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
       "description": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images\t\n\nApple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming...",
@@ -660,7 +924,7 @@
       "domain": "theverge.com",
       "pubDate": "2026-11-30T19:14:07.000Z",
       "category": "ai",
-      "score": 94.6,
+      "score": 90.6,
       "imageUrl": null
     },
     {
@@ -671,7 +935,7 @@
       "domain": "theverge.com",
       "pubDate": "2026-11-30T15:15:41.000Z",
       "category": "ai",
-      "score": 94.6,
+      "score": 90.6,
       "imageUrl": null
     },
     {
@@ -682,7 +946,18 @@
       "domain": "theverge.com",
       "pubDate": "2026-11-30T15:10:04.000Z",
       "category": "ai",
-      "score": 94.6,
+      "score": 90.6,
+      "imageUrl": null
+    },
+    {
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "description": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Mon, 30 Nov 2026 21:17:40 +0000",
+      "category": "ai",
+      "score": 90,
       "imageUrl": null
     },
     {
@@ -693,7 +968,7 @@
       "domain": "techcrunch.com",
       "pubDate": "Mon, 30 Nov 2026 20:09:28 +0000",
       "category": "ai",
-      "score": 94,
+      "score": 90,
       "imageUrl": null
     },
     {
@@ -704,29 +979,7 @@
       "domain": "techcrunch.com",
       "pubDate": "Mon, 30 Nov 2026 15:59:45 +0000",
       "category": "ai",
-      "score": 94,
-      "imageUrl": null
-    },
-    {
-      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-      "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-      "description": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Mon, 30 Nov 2026 10:17:10 GMT",
-      "category": "ai",
-      "score": 93.5,
-      "imageUrl": null
-    },
-    {
-      "title": "Boston Scientific Data Breach Exposes 177,000 People",
-      "link": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-      "description": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. \nThe post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Mon, 30 Nov 2026 10:02:45 +0000",
-      "category": "fraud",
-      "score": 92,
+      "score": 90,
       "imageUrl": null
     },
     {
@@ -737,7 +990,51 @@
       "domain": "theverge.com",
       "pubDate": "2026-11-30T15:03:11.000Z",
       "category": "ai",
-      "score": 91.6,
+      "score": 87.6,
+      "imageUrl": null
+    },
+    {
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "description": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+      "source": "BBC Technology",
+      "domain": "bbc.com",
+      "pubDate": "Tue, 01 Dec 2026 12:44:26 GMT",
+      "category": "ai",
+      "score": 83.5,
+      "imageUrl": null
+    },
+    {
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "description": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+      "source": "BBC Technology",
+      "domain": "bbc.com",
+      "pubDate": "Tue, 01 Dec 2026 10:22:28 GMT",
+      "category": "fraud",
+      "score": 83.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "description": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "source": "BBC Technology",
+      "domain": "bbc.com",
+      "pubDate": "Mon, 30 Nov 2026 10:17:10 GMT",
+      "category": "ai",
+      "score": 83.5,
+      "imageUrl": null
+    },
+    {
+      "title": "The Next Way to Talk to A.I. Might Be Not Talking at All",
+      "link": "https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html",
+      "description": "A San Francisco start-up has raised $93.5 million for headphones that turn silently mouthed words into text, joining Apple in a race to make dictation silent.",
+      "source": "NY Times Tech",
+      "domain": "nytimes.com",
+      "pubDate": "Tue, 01 Dec 2026 10:03:57 +0000",
+      "category": "ai",
+      "score": 83.5,
       "imageUrl": null
     },
     {
@@ -748,7 +1045,7 @@
       "domain": "techcrunch.com",
       "pubDate": "Mon, 30 Nov 2026 16:15:45 +0000",
       "category": "ai",
-      "score": 85,
+      "score": 81,
       "imageUrl": null
     },
     {
@@ -759,7 +1056,40 @@
       "domain": "techcrunch.com",
       "pubDate": "Mon, 30 Nov 2026 15:45:19 +0000",
       "category": "ai",
-      "score": 85,
+      "score": 81,
+      "imageUrl": null
+    },
+    {
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "description": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said i...",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "pubDate": "2026-12-01T11:48:41.000Z",
+      "category": "ai",
+      "score": 79.6,
+      "imageUrl": null
+    },
+    {
+      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "description": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Tue, 01 Dec 2026 06:56:28 -0500",
+      "category": "fraud",
+      "score": 79.6,
+      "imageUrl": null
+    },
+    {
+      "title": "CISA warns of hackers using AI tools to target federal agencies",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Tue, 01 Dec 2026 05:47:28 -0500",
+      "category": "ai",
+      "score": 79.6,
       "imageUrl": null
     },
     {
@@ -770,7 +1100,7 @@
       "domain": "bbc.com",
       "pubDate": "Mon, 30 Nov 2026 18:23:03 GMT",
       "category": "ai",
-      "score": 83.5,
+      "score": 79.5,
       "imageUrl": null
     },
     {
@@ -779,9 +1109,9 @@
       "description": "The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.",
       "source": "NY Times Tech",
       "domain": "nytimes.com",
-      "pubDate": "Mon, 30 Nov 2026 20:04:36 +0000",
+      "pubDate": "Mon, 30 Nov 2026 22:12:39 +0000",
       "category": "ai",
-      "score": 83.5,
+      "score": 79.5,
       "imageUrl": null
     },
     {
@@ -792,18 +1122,117 @@
       "domain": "nytimes.com",
       "pubDate": "Mon, 30 Nov 2026 15:11:32 +0000",
       "category": "ai",
-      "score": 83.5,
+      "score": 79.5,
       "imageUrl": null
     },
     {
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "description": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees i...",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "pubDate": "2026-11-29T21:43:48.000Z",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "description": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals...",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
       "category": "ai",
-      "score": 81.6,
+      "score": 79,
+      "imageUrl": null
+    },
+    {
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "description": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Tue, 01 Dec 2026 08:30:00 +0000",
+      "category": "ai",
+      "score": 79,
+      "imageUrl": null
+    },
+    {
+      "title": "easyDNS Data Breach Impacts Customer Information",
+      "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+      "description": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes.\nThe post easyDNS Data Breach Impacts Customer Information appeared first on Security...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Tue, 01 Dec 2026 13:37:38 +0000",
+      "category": "both",
+      "score": 79,
+      "imageUrl": null
+    },
+    {
+      "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+      "link": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+      "description": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks.\nThe post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWee...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Tue, 01 Dec 2026 13:27:50 +0000",
+      "category": "ai",
+      "score": 79,
+      "imageUrl": null
+    },
+    {
+      "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+      "link": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+      "description": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials.\nThe post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Tue, 01 Dec 2026 11:22:16 +0000",
+      "category": "ai",
+      "score": 79,
+      "imageUrl": null
+    },
+    {
+      "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+      "link": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+      "description": "The Office of the Chief Information Officer said the activity was detected over the past several weeks.\nThe post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Tue, 01 Dec 2026 11:11:46 +0000",
+      "category": "ai",
+      "score": 79,
+      "imageUrl": null
+    },
+    {
+      "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+      "link": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+      "description": "Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information.\nThe post Hackers Exfiltrate Data From Japanese Power Giant JE...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Tue, 01 Dec 2026 09:01:01 +0000",
+      "category": "ai",
+      "score": 79,
+      "imageUrl": null
+    },
+    {
+      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+      "description": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising custom...",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Tue, 01 Dec 2026 02:00:00 -0500",
+      "category": "ai",
+      "score": 77.6,
+      "imageUrl": null
+    },
+    {
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "description": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Tue, 01 Dec 2026 08:00:00 +0000",
+      "category": "ai",
+      "score": 77,
+      "imageUrl": null
+    },
+    {
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [....",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Tue, 01 Dec 2026 08:08:08 -0500",
+      "category": "fraud",
+      "score": 76.6,
       "imageUrl": null
     },
     {
@@ -814,7 +1243,18 @@
       "domain": "arstechnica.com",
       "pubDate": "Mon, 30 Nov 2026 20:13:36 +0000",
       "category": "ai",
-      "score": 80.5,
+      "score": 76.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+      "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+      "description": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test.",
+      "source": "Dark Reading",
+      "domain": "darkreading.com",
+      "pubDate": "Mon, 30 Nov 2026 23:02:20 GMT",
+      "category": "ai",
+      "score": 76.5,
       "imageUrl": null
     },
     {
@@ -825,7 +1265,7 @@
       "domain": "darkreading.com",
       "pubDate": "Mon, 30 Nov 2026 19:36:32 GMT",
       "category": "ai",
-      "score": 80.5,
+      "score": 76.5,
       "imageUrl": null
     },
     {
@@ -836,7 +1276,7 @@
       "domain": "darkreading.com",
       "pubDate": "Mon, 30 Nov 2026 19:15:23 GMT",
       "category": "both",
-      "score": 80.5,
+      "score": 76.5,
       "imageUrl": null
     },
     {
@@ -847,7 +1287,18 @@
       "domain": "darkreading.com",
       "pubDate": "Mon, 30 Nov 2026 15:48:50 GMT",
       "category": "both",
-      "score": 80.5,
+      "score": 76.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+      "link": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+      "description": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution.\nThe post Critical WordPress WP Rocket Vulnerability Exploited Da...",
+      "source": "SecurityWeek",
+      "domain": "securityweek.com",
+      "pubDate": "Tue, 01 Dec 2026 10:59:57 +0000",
+      "category": "fraud",
+      "score": 76,
       "imageUrl": null
     },
     {
@@ -858,7 +1309,18 @@
       "domain": "theverge.com",
       "pubDate": "2026-11-30T20:32:52.000Z",
       "category": "both",
-      "score": 79.6,
+      "score": 75.6,
+      "imageUrl": null
+    },
+    {
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "description": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [....",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Mon, 30 Nov 2026 16:26:26 -0500",
+      "category": "ai",
+      "score": 75.6,
       "imageUrl": null
     },
     {
@@ -869,7 +1331,7 @@
       "domain": "bleepingcomputer.com",
       "pubDate": "Mon, 30 Nov 2026 15:18:59 -0500",
       "category": "both",
-      "score": 79.6,
+      "score": 75.6,
       "imageUrl": null
     },
     {
@@ -880,7 +1342,7 @@
       "domain": "bleepingcomputer.com",
       "pubDate": "Mon, 30 Nov 2026 10:01:11 -0500",
       "category": "ai",
-      "score": 79.6,
+      "score": 75.6,
       "imageUrl": null
     },
     {
@@ -891,7 +1353,7 @@
       "domain": "techcrunch.com",
       "pubDate": "Mon, 30 Nov 2026 17:00:00 +0000",
       "category": "ai",
-      "score": 79,
+      "score": 75,
       "imageUrl": null
     },
     {
@@ -902,7 +1364,7 @@
       "domain": "techcrunch.com",
       "pubDate": "Mon, 30 Nov 2026 16:44:41 +0000",
       "category": "ai",
-      "score": 79,
+      "score": 75,
       "imageUrl": null
     },
     {
@@ -913,73 +1375,7 @@
       "domain": "techcrunch.com",
       "pubDate": "Mon, 30 Nov 2026 15:05:53 +0000",
       "category": "ai",
-      "score": 79,
-      "imageUrl": null
-    },
-    {
-      "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
-      "link": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
-      "description": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it.\nThe post pCloud Says Hackers Accessed Encrypted Password Manager Data...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Mon, 30 Nov 2026 18:55:41 +0000",
-      "category": "ai",
-      "score": 79,
-      "imageUrl": null
-    },
-    {
-      "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
-      "link": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
-      "description": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases.\nThe post SAT Administrator College Board Breached in AI-...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Mon, 30 Nov 2026 18:27:07 +0000",
-      "category": "ai",
-      "score": 79,
-      "imageUrl": null
-    },
-    {
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "description": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Qui...",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "pubDate": "2026-11-30T13:14:30.000Z",
-      "category": "ai",
-      "score": 77.6,
-      "imageUrl": null
-    },
-    {
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-      "description": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Mon, 30 Nov 2026 07:39:54 -0500",
-      "category": "ai",
-      "score": 77.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Com group leader gets 14.5 years for blackmailing young girls",
-      "link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-      "description": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of youn...",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Mon, 30 Nov 2026 06:24:10 -0500",
-      "category": "both",
-      "score": 77.6,
-      "imageUrl": null
-    },
-    {
-      "title": "easyDNS data breach exposes customer personal info, AWS keys",
-      "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-      "description": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Mon, 30 Nov 2026 03:53:56 -0500",
-      "category": "both",
-      "score": 77.6,
+      "score": 75,
       "imageUrl": null
     },
     {
@@ -990,7 +1386,7 @@
       "domain": "techcrunch.com",
       "pubDate": "Mon, 30 Nov 2026 14:23:06 +0000",
       "category": "ai",
-      "score": 77,
+      "score": 75,
       "imageUrl": null
     },
     {
@@ -1001,29 +1397,40 @@
       "domain": "techcrunch.com",
       "pubDate": "Mon, 30 Nov 2026 14:11:43 +0000",
       "category": "ai",
-      "score": 77,
+      "score": 75,
       "imageUrl": null
     },
     {
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "description": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Mon, 30 Nov 2026 13:47:50 +0000",
-      "category": "ai",
-      "score": 77,
-      "imageUrl": null
-    },
-    {
-      "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
-      "link": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
-      "description": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption.\nThe post Quantum and Cybersecurity – Everything You Wanted to Know, b...",
+      "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+      "link": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+      "description": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it.\nThe post pCloud Says Hackers Accessed Encrypted Password Manager Data...",
       "source": "SecurityWeek",
       "domain": "securityweek.com",
-      "pubDate": "Mon, 30 Nov 2026 12:00:00 +0000",
+      "pubDate": "Mon, 30 Nov 2026 18:55:41 +0000",
       "category": "ai",
-      "score": 77,
+      "score": 75,
+      "imageUrl": null
+    },
+    {
+      "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+      "link": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+      "description": "The Silicon Valley A.I. chip maker favored business as usual over U.S. policies designed to limit China, according to an examination by The New York Times.",
+      "source": "NY Times Tech",
+      "domain": "nytimes.com",
+      "pubDate": "Tue, 01 Dec 2026 10:04:04 +0000",
+      "category": "general",
+      "score": 74.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "description": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees i...",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "pubDate": "2026-11-29T21:43:48.000Z",
+      "category": "ai",
+      "score": 73.6,
       "imageUrl": null
     },
     {
@@ -1034,29 +1441,7 @@
       "domain": "securityweek.com",
       "pubDate": "Mon, 30 Nov 2026 18:38:45 +0000",
       "category": "fraud",
-      "score": 76,
-      "imageUrl": null
-    },
-    {
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "description": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Sun, 29 Nov 2026 21:29:31 +0000",
-      "category": "ai",
-      "score": 75,
-      "imageUrl": null
-    },
-    {
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "description": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Sat, 28 Nov 2026 11:35:34 GMT",
-      "category": "ai",
-      "score": 74.5,
+      "score": 72,
       "imageUrl": null
     },
     {
@@ -1067,18 +1452,7 @@
       "domain": "nytimes.com",
       "pubDate": "Mon, 30 Nov 2026 16:08:48 +0000",
       "category": "general",
-      "score": 74.5,
-      "imageUrl": null
-    },
-    {
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "description": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Mon, 30 Nov 2026 11:20:14 -0500",
-      "category": "general",
-      "score": 70.6,
+      "score": 70.5,
       "imageUrl": null
     },
     {
@@ -1104,6 +1478,50 @@
       "imageUrl": null
     },
     {
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "description": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Qui...",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "pubDate": "2026-11-30T13:14:30.000Z",
+      "category": "ai",
+      "score": 67.6,
+      "imageUrl": null
+    },
+    {
+      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "description": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Mon, 30 Nov 2026 07:39:54 -0500",
+      "category": "ai",
+      "score": 67.6,
+      "imageUrl": null
+    },
+    {
+      "title": "Com group leader gets 14.5 years for blackmailing young girls",
+      "link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+      "description": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of youn...",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Mon, 30 Nov 2026 06:24:10 -0500",
+      "category": "both",
+      "score": 67.6,
+      "imageUrl": null
+    },
+    {
+      "title": "easyDNS data breach exposes customer personal info, AWS keys",
+      "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "description": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Mon, 30 Nov 2026 03:53:56 -0500",
+      "category": "both",
+      "score": 67.6,
+      "imageUrl": null
+    },
+    {
       "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
       "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
       "description": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
@@ -1115,14 +1533,69 @@
       "imageUrl": null
     },
     {
-      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-      "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-      "description": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council.\nThe post Hackers Got Into the Air Force Cloud Computing System but Critical Parts No...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Sun, 29 Nov 2026 08:30:58 +0000",
+      "title": "The CISO's Evolving Role: From Risk to Resilience",
+      "link": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+      "description": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber...",
+      "source": "Dark Reading",
+      "domain": "darkreading.com",
+      "pubDate": "Mon, 30 Nov 2026 20:48:18 GMT",
+      "category": "general",
+      "score": 67.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "description": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Mon, 30 Nov 2026 13:47:50 +0000",
       "category": "ai",
       "score": 67,
+      "imageUrl": null
+    },
+    {
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "description": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Sun, 29 Nov 2026 21:29:31 +0000",
+      "category": "ai",
+      "score": 67,
+      "imageUrl": null
+    },
+    {
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "description": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Mon, 30 Nov 2026 11:20:14 -0500",
+      "category": "general",
+      "score": 66.6,
+      "imageUrl": null
+    },
+    {
+      "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
+      "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+      "description": "\"We made our accounting folks extremely ecstatic.\"",
+      "source": "Ars Technica",
+      "domain": "arstechnica.com",
+      "pubDate": "Mon, 30 Nov 2026 23:29:26 +0000",
+      "category": "general",
+      "score": 61.5,
+      "imageUrl": null
+    },
+    {
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "description": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) co...",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Mon, 30 Nov 2026 18:16:29 -0500",
+      "category": "general",
+      "score": 60.6,
       "imageUrl": null
     },
     {
@@ -1133,7 +1606,7 @@
       "domain": "nytimes.com",
       "pubDate": "Mon, 30 Nov 2026 02:41:43 +0000",
       "category": "general",
-      "score": 64.5,
+      "score": 56.5,
       "imageUrl": null
     },
     {
@@ -1144,7 +1617,7 @@
       "domain": "bleepingcomputer.com",
       "pubDate": "Mon, 30 Nov 2026 08:08:08 -0500",
       "category": "general",
-      "score": 62.6,
+      "score": 52.6,
       "imageUrl": null
     },
     {
@@ -1155,18 +1628,7 @@
       "domain": "bleepingcomputer.com",
       "pubDate": "Mon, 30 Nov 2026 05:10:14 -0500",
       "category": "general",
-      "score": 62.6,
-      "imageUrl": null
-    },
-    {
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "description": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registra...",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Sat, 28 Nov 2026 12:45:59 -0500",
-      "category": "fraud",
-      "score": 61.6,
+      "score": 52.6,
       "imageUrl": null
     },
     {
@@ -1177,62 +1639,7 @@
       "domain": "techcrunch.com",
       "pubDate": "Sun, 29 Nov 2026 21:54:57 +0000",
       "category": "general",
-      "score": 60,
-      "imageUrl": null
-    },
-    {
-      "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-      "link": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-      "description": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack.\nThe post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattac...",
-      "source": "SecurityWeek",
-      "domain": "securityweek.com",
-      "pubDate": "Mon, 30 Nov 2026 08:22:53 +0000",
-      "category": "general",
-      "score": 60,
-      "imageUrl": null
-    },
-    {
-      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-      "description": "With an official PC version potentially still months away, fans are getting impatient.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Sat, 28 Nov 2026 01:30:50 GMT",
-      "category": "ai",
-      "score": 59.5,
-      "imageUrl": null
-    },
-    {
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "description": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Sat, 28 Nov 2026 10:32:49 -0500",
-      "category": "both",
-      "score": 55.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Sat, 28 Nov 2026 14:00:00 +0000",
-      "category": "ai",
-      "score": 55,
-      "imageUrl": null
-    },
-    {
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "description": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations....",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Sun, 29 Nov 2026 09:20:29 -0500",
-      "category": "general",
-      "score": 52.6,
+      "score": 52,
       "imageUrl": null
     },
     {
@@ -1253,17 +1660,6 @@
       "source": "BBC Technology",
       "domain": "bbc.com",
       "pubDate": "Sat, 28 Nov 2026 16:01:09 GMT",
-      "category": "general",
-      "score": 44.5,
-      "imageUrl": null
-    },
-    {
-      "title": "Tech Now",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
-      "description": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Sat, 28 Nov 2026 01:00:00 GMT",
       "category": "general",
       "score": 44.5,
       "imageUrl": null
