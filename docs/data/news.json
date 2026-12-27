@@ -1,26 +1,37 @@
 {
   "metadata": {
-    "generated": "2026-12-27T15:02:27.793Z",
+    "generated": "2026-12-27T20:20:06.920Z",
     "timezone": "UTC",
     "windowDays": 3,
-    "totalArticles": 22,
+    "totalArticles": 23,
     "sources": 7,
     "hasNewsAPI": false,
     "hasOpenAI": false
   },
   "summary": {
     "type": "extractive",
-    "content": "Today's selection covers 22 articles from 7 trusted sources, including 13 on Artificial Intelligence and 7 on Fraud/Cybersecurity.\n\n• **AI Spotlight**: OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding\n• **Companies in Focus**: Coverage includes developments from OpenAI, Meta\n• **Security Alert**: How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling\n• **Threat Landscape**: Today's coverage highlights data breaches\n• **Source Diversity**: Articles sourced from NY Times Tech, BleepingComputer, TechCrunch, BBC Technology, Dark Reading and others\n• **Fresh Content**: 7 articles published in the last 24 hours",
-    "generated": "2026-12-27T15:02:27.793Z",
+    "content": "Today's selection covers 23 articles from 7 trusted sources, including 14 on Artificial Intelligence and 9 on Fraud/Cybersecurity.\n\n• **AI Spotlight**: Google says it’s adding guardrails to prevent Gemini from weakening cryptography\n• **Companies in Focus**: Coverage includes developments from OpenAI, Google\n• **Security Alert**: Vodafone data breach exposes banking details of some UK customers\n• **Threat Landscape**: Today's coverage highlights data breaches\n• **Source Diversity**: Articles sourced from TechCrunch, NY Times Tech, BleepingComputer, BBC Technology, Dark Reading and others\n• **Fresh Content**: 7 articles published in the last 24 hours",
+    "generated": "2026-12-27T20:20:06.920Z",
     "stats": {
-      "totalArticles": 22,
-      "aiArticles": 13,
-      "fraudArticles": 7,
+      "totalArticles": 23,
+      "aiArticles": 14,
+      "fraudArticles": 9,
       "sources": 7,
       "todayCount": 7
     }
   },
   "top": [
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "description": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Sun, 27 Dec 2026 19:32:22 +0000",
+      "category": "ai",
+      "score": 94,
+      "imageUrl": null
+    },
     {
       "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
       "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
@@ -29,9 +40,55 @@
       "domain": "nytimes.com",
       "pubDate": "Sat, 26 Dec 2026 15:31:45 +0000",
       "category": "ai",
-      "score": 94.5,
+      "score": 86.5,
       "imageUrl": null
     },
+    {
+      "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+      "link": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+      "description": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+      "source": "NY Times Tech",
+      "domain": "nytimes.com",
+      "pubDate": "Sun, 27 Dec 2026 16:40:22 +0000",
+      "category": "ai",
+      "score": 83.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "description": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Sun, 27 Dec 2026 11:40:59 -0500",
+      "category": "both",
+      "score": 79.6,
+      "imageUrl": null
+    },
+    {
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "description": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Sun, 27 Dec 2026 10:37:46 -0500",
+      "category": "both",
+      "score": 79.6,
+      "imageUrl": null
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "description": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Sun, 27 Dec 2026 17:00:00 +0000",
+      "category": "both",
+      "score": 79,
+      "imageUrl": null
+    }
+  ],
+  "more": [
     {
       "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
       "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
@@ -40,29 +97,7 @@
       "domain": "nytimes.com",
       "pubDate": "Sat, 26 Dec 2026 15:35:16 +0000",
       "category": "fraud",
-      "score": 85.5,
-      "imageUrl": null
-    },
-    {
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "description": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicio...",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Sat, 26 Dec 2026 10:32:34 -0500",
-      "category": "fraud",
-      "score": 78.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "description": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Sat, 26 Dec 2026 11:49:38 -0500",
-      "category": "ai",
-      "score": 75.6,
+      "score": 77.5,
       "imageUrl": null
     },
     {
@@ -76,19 +111,6 @@
       "score": 75,
       "imageUrl": null
     },
-    {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Sat, 26 Dec 2026 18:25:12 +0000",
-      "category": "ai",
-      "score": 75,
-      "imageUrl": null
-    }
-  ],
-  "more": [
     {
       "title": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
       "link": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
@@ -112,6 +134,17 @@
       "imageUrl": null
     },
     {
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "description": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicio...",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Sat, 26 Dec 2026 10:32:34 -0500",
+      "category": "fraud",
+      "score": 70.6,
+      "imageUrl": null
+    },
+    {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
@@ -123,6 +156,17 @@
       "imageUrl": null
     },
     {
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "description": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Sat, 26 Dec 2026 11:49:38 -0500",
+      "category": "ai",
+      "score": 67.6,
+      "imageUrl": null
+    },
+    {
       "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
       "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
       "description": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support f...",
@@ -131,6 +175,17 @@
       "pubDate": "Sat, 26 Dec 2026 09:31:40 -0500",
       "category": "fraud",
       "score": 67.6,
+      "imageUrl": null
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Sat, 26 Dec 2026 18:25:12 +0000",
+      "category": "ai",
+      "score": 67,
       "imageUrl": null
     },
     {
@@ -167,17 +222,6 @@
       "imageUrl": null
     },
     {
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Thu, 24 Dec 2026 16:40:54 GMT",
-      "category": "ai",
-      "score": 59.5,
-      "imageUrl": null
-    },
-    {
       "title": "A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]",
       "link": "https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html",
       "description": "“You shouldn’t overbeat scrambled eggs.”",
@@ -189,14 +233,14 @@
       "imageUrl": null
     },
     {
-      "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
-      "link": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
-      "description": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
-      "source": "NY Times Tech",
-      "domain": "nytimes.com",
-      "pubDate": "Thu, 24 Dec 2026 17:40:31 +0000",
-      "category": "ai",
-      "score": 59.5,
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted...",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "pubDate": "2026-12-25T12:00:00.000Z",
+      "category": "general",
+      "score": 46.6,
       "imageUrl": null
     },
     {
@@ -206,39 +250,6 @@
       "source": "BleepingComputer",
       "domain": "bleepingcomputer.com",
       "pubDate": "Fri, 25 Dec 2026 10:21:32 -0500",
-      "category": "general",
-      "score": 58.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "description": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic opera...",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "pubDate": "2026-12-24T18:00:00.000Z",
-      "category": "ai",
-      "score": 55.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Thu, 24 Dec 2026 16:01:28 +0000",
-      "category": "both",
-      "score": 55,
-      "imageUrl": null
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted...",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "pubDate": "2026-12-25T12:00:00.000Z",
       "category": "general",
       "score": 46.6,
       "imageUrl": null
@@ -268,6 +279,17 @@
   ],
   "all": [
     {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "description": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Sun, 27 Dec 2026 19:32:22 +0000",
+      "category": "ai",
+      "score": 94,
+      "imageUrl": null
+    },
+    {
       "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
       "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
       "description": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
@@ -275,7 +297,51 @@
       "domain": "nytimes.com",
       "pubDate": "Sat, 26 Dec 2026 15:31:45 +0000",
       "category": "ai",
-      "score": 94.5,
+      "score": 86.5,
+      "imageUrl": null
+    },
+    {
+      "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+      "link": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+      "description": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+      "source": "NY Times Tech",
+      "domain": "nytimes.com",
+      "pubDate": "Sun, 27 Dec 2026 16:40:22 +0000",
+      "category": "ai",
+      "score": 83.5,
+      "imageUrl": null
+    },
+    {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "description": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Sun, 27 Dec 2026 11:40:59 -0500",
+      "category": "both",
+      "score": 79.6,
+      "imageUrl": null
+    },
+    {
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "description": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Sun, 27 Dec 2026 10:37:46 -0500",
+      "category": "both",
+      "score": 79.6,
+      "imageUrl": null
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "description": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Sun, 27 Dec 2026 17:00:00 +0000",
+      "category": "both",
+      "score": 79,
       "imageUrl": null
     },
     {
@@ -286,29 +352,7 @@
       "domain": "nytimes.com",
       "pubDate": "Sat, 26 Dec 2026 15:35:16 +0000",
       "category": "fraud",
-      "score": 85.5,
-      "imageUrl": null
-    },
-    {
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "description": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicio...",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Sat, 26 Dec 2026 10:32:34 -0500",
-      "category": "fraud",
-      "score": 78.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "description": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-      "source": "BleepingComputer",
-      "domain": "bleepingcomputer.com",
-      "pubDate": "Sat, 26 Dec 2026 11:49:38 -0500",
-      "category": "ai",
-      "score": 75.6,
+      "score": 77.5,
       "imageUrl": null
     },
     {
@@ -319,17 +363,6 @@
       "domain": "techcrunch.com",
       "pubDate": "Sat, 26 Dec 2026 21:30:32 +0000",
       "category": "both",
-      "score": 75,
-      "imageUrl": null
-    },
-    {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Sat, 26 Dec 2026 18:25:12 +0000",
-      "category": "ai",
       "score": 75,
       "imageUrl": null
     },
@@ -356,6 +389,17 @@
       "imageUrl": null
     },
     {
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "description": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicio...",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Sat, 26 Dec 2026 10:32:34 -0500",
+      "category": "fraud",
+      "score": 70.6,
+      "imageUrl": null
+    },
+    {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
@@ -367,6 +411,17 @@
       "imageUrl": null
     },
     {
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "description": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "source": "BleepingComputer",
+      "domain": "bleepingcomputer.com",
+      "pubDate": "Sat, 26 Dec 2026 11:49:38 -0500",
+      "category": "ai",
+      "score": 67.6,
+      "imageUrl": null
+    },
+    {
       "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
       "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
       "description": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support f...",
@@ -375,6 +430,17 @@
       "pubDate": "Sat, 26 Dec 2026 09:31:40 -0500",
       "category": "fraud",
       "score": 67.6,
+      "imageUrl": null
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "source": "TechCrunch",
+      "domain": "techcrunch.com",
+      "pubDate": "Sat, 26 Dec 2026 18:25:12 +0000",
+      "category": "ai",
+      "score": 67,
       "imageUrl": null
     },
     {
@@ -411,17 +477,6 @@
       "imageUrl": null
     },
     {
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "source": "BBC Technology",
-      "domain": "bbc.com",
-      "pubDate": "Thu, 24 Dec 2026 16:40:54 GMT",
-      "category": "ai",
-      "score": 59.5,
-      "imageUrl": null
-    },
-    {
       "title": "A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]",
       "link": "https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html",
       "description": "“You shouldn’t overbeat scrambled eggs.”",
@@ -433,14 +488,14 @@
       "imageUrl": null
     },
     {
-      "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
-      "link": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
-      "description": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
-      "source": "NY Times Tech",
-      "domain": "nytimes.com",
-      "pubDate": "Thu, 24 Dec 2026 17:40:31 +0000",
-      "category": "ai",
-      "score": 59.5,
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted...",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "pubDate": "2026-12-25T12:00:00.000Z",
+      "category": "general",
+      "score": 46.6,
       "imageUrl": null
     },
     {
@@ -450,39 +505,6 @@
       "source": "BleepingComputer",
       "domain": "bleepingcomputer.com",
       "pubDate": "Fri, 25 Dec 2026 10:21:32 -0500",
-      "category": "general",
-      "score": 58.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "description": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic opera...",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "pubDate": "2026-12-24T18:00:00.000Z",
-      "category": "ai",
-      "score": 55.6,
-      "imageUrl": null
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "source": "TechCrunch",
-      "domain": "techcrunch.com",
-      "pubDate": "Thu, 24 Dec 2026 16:01:28 +0000",
-      "category": "both",
-      "score": 55,
-      "imageUrl": null
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted...",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "pubDate": "2026-12-25T12:00:00.000Z",
       "category": "general",
       "score": 46.6,
       "imageUrl": null
